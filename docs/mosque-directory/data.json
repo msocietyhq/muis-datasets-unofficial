@@ -2,8 +2,8 @@
   "meta": {
     "source": "MUIS Mosque Directory",
     "source_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/",
-    "last_scraped": "2026-09-22",
-    "last_checked": "2026-12-02T17:05:45.061Z",
+    "last_scraped": "2026-12-03",
+    "last_checked": "2026-12-03T21:15:06.128Z",
     "total_count": 70
   },
   "mosques": [
@@ -1444,22 +1444,12 @@
       ]
     },
     {
-      "slug": "malabar",
-      "name": "Malabar",
-      "address": "471 Victoria Street Singapore 198370",
-      "postal_code": "198370",
       "district": "South",
-      "phone": "62943862",
-      "email": "admin@malabar.org.sg",
-      "website": null,
-      "description": "One can hardly miss this blue-tiled building adorned with gold-coloured domes located at the junction of Victoria Street and Jalan Sultan. This redeveloped masjid was first built in 1918. in 1962, it underwent major rebuilding into what it is today. Located in the Central part of the island, it serves the needs of office workers around the area and has a capacity of 1000 people. Besides religious classes, it organizes zikir sessions.",
-      "features": [],
       "coordinates": {
         "lat": 1.30503916442958,
         "lng": 103.859733415078
       },
       "logo_url": null,
-      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/malabar/",
       "instagram_url": "https://www.instagram.com/masjidmalabar/",
       "nearest_mrt": [
         {
@@ -1469,7 +1459,17 @@
           ],
           "note": "6 min walk (450 m)"
         }
-      ]
+      ],
+      "slug": "malabar",
+      "name": "Malabar",
+      "address": "471 Victoria Street Singapore 198370",
+      "postal_code": "198370",
+      "phone": "62943862",
+      "email": "info@malabar.mosque.sg",
+      "website": null,
+      "description": "One can hardly miss this blue-tiled building adorned with gold-coloured domes located at the junction of Victoria Street and Jalan Sultan. This redeveloped masjid was first built in 1918. in 1962, it underwent major rebuilding into what it is today. Located in the Central part of the island, it serves the needs of office workers around the area and has a capacity of 1000 people. Besides religious classes, it organizes zikir sessions.",
+      "features": [],
+      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/malabar/"
     },
     {
       "slug": "moulana-mohd-ali",
