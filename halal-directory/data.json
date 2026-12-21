@@ -2,8 +2,8 @@
   "meta": {
     "source": "MUIS Halal Certified Establishments",
     "source_url": "https://halal.muis.gov.sg/halal/establishments",
-    "last_scraped": "2026-12-14",
-    "total_count": 4723
+    "last_scraped": "2026-12-21",
+    "total_count": 4743
   },
   "establishments": [
     {
@@ -3135,30 +3135,6 @@
       "coordinates": {
         "lat": 1.4333,
         "lng": 103.7755
-      },
-      "scheme": {
-        "id": 100,
-        "name": "Eating Establishment"
-      },
-      "sub_scheme": {
-        "id": 108,
-        "name": "Snack Bar / Bakery"
-      },
-      "type": {
-        "id": 0,
-        "name": "Default"
-      },
-      "logo_url": null
-    },
-    {
-      "id": "ab0aa252-0db8-47bc-aaf9-8af49544ceec",
-      "certificate_number": "EEBN21060012379",
-      "name": "DOMINO'S PIZZA SINGAPORE PTE. LTD.",
-      "address": "505 WEST COAST DRIVE #01-210 120505",
-      "postal_code": "120505",
-      "coordinates": {
-        "lat": 1.3123,
-        "lng": 103.76
       },
       "scheme": {
         "id": 100,
@@ -9990,6 +9966,126 @@
       "coordinates": {
         "lat": 1.3223,
         "lng": 103.9325
+      },
+      "scheme": {
+        "id": 100,
+        "name": "Eating Establishment"
+      },
+      "sub_scheme": {
+        "id": 104,
+        "name": "Food Kiosk"
+      },
+      "type": {
+        "id": 0,
+        "name": "Default"
+      },
+      "logo_url": null
+    },
+    {
+      "id": "fb3f761e-6c41-44bc-b72e-028c75a57a71",
+      "certificate_number": "EEFK26120000066",
+      "name": "READY TO EAT CORNER",
+      "address": "61 PASIR RIS DRIVE 1 519525",
+      "postal_code": "519525",
+      "coordinates": {
+        "lat": 1.3749,
+        "lng": 103.9406
+      },
+      "scheme": {
+        "id": 100,
+        "name": "Eating Establishment"
+      },
+      "sub_scheme": {
+        "id": 104,
+        "name": "Food Kiosk"
+      },
+      "type": {
+        "id": 0,
+        "name": "Default"
+      },
+      "logo_url": null
+    },
+    {
+      "id": "fb3f761e-6c41-44bc-b72e-028c75a57a71",
+      "certificate_number": "EEFK26120000070",
+      "name": "READY TO EAT CORNER",
+      "address": "2225 ANG MO KIO AVENUE 8 569810",
+      "postal_code": "569810",
+      "coordinates": {
+        "lat": 1.3626,
+        "lng": 103.8526
+      },
+      "scheme": {
+        "id": 100,
+        "name": "Eating Establishment"
+      },
+      "sub_scheme": {
+        "id": 104,
+        "name": "Food Kiosk"
+      },
+      "type": {
+        "id": 0,
+        "name": "Default"
+      },
+      "logo_url": null
+    },
+    {
+      "id": "fb3f761e-6c41-44bc-b72e-028c75a57a71",
+      "certificate_number": "EEFK26120000071",
+      "name": "READY TO EAT CORNER",
+      "address": "160 YIO CHU KANG ROAD ESSO YIO CHU KANG A 545614",
+      "postal_code": "545614",
+      "coordinates": {
+        "lat": 1.361,
+        "lng": 103.8739
+      },
+      "scheme": {
+        "id": 100,
+        "name": "Eating Establishment"
+      },
+      "sub_scheme": {
+        "id": 104,
+        "name": "Food Kiosk"
+      },
+      "type": {
+        "id": 0,
+        "name": "Default"
+      },
+      "logo_url": null
+    },
+    {
+      "id": "fb3f761e-6c41-44bc-b72e-028c75a57a71",
+      "certificate_number": "EEFK26120000073",
+      "name": "READY TO EAT CORNER",
+      "address": "10 YISHUN AVENUE 9 ESSO YISHUN 768888",
+      "postal_code": "768888",
+      "coordinates": {
+        "lat": 1.4316,
+        "lng": 103.8399
+      },
+      "scheme": {
+        "id": 100,
+        "name": "Eating Establishment"
+      },
+      "sub_scheme": {
+        "id": 104,
+        "name": "Food Kiosk"
+      },
+      "type": {
+        "id": 0,
+        "name": "Default"
+      },
+      "logo_url": null
+    },
+    {
+      "id": "fb3f761e-6c41-44bc-b72e-028c75a57a71",
+      "certificate_number": "EEFK26120000074",
+      "name": "READY TO EAT CORNER",
+      "address": "211 PUNGGOL ROAD ESSO SENGKANG 546673",
+      "postal_code": "546673",
+      "coordinates": {
+        "lat": 1.3852,
+        "lng": 103.9005
       },
       "scheme": {
         "id": 100,
@@ -17662,6 +17758,27 @@
       "logo_url": null
     },
     {
+      "id": "c29d3d79-be86-4e23-aadf-f0eb012d5ec1",
+      "certificate_number": "EEHK20240000920",
+      "name": "Jiak Papa Ban Mian Fish Soup (S8) @ Koufu WoodlandsHealthHospital",
+      "address": "17 WOODLANDS DRIVE 17 #B1-03/04, Stall 8 737628",
+      "postal_code": "737628",
+      "coordinates": null,
+      "scheme": {
+        "id": 100,
+        "name": "Eating Establishment"
+      },
+      "sub_scheme": {
+        "id": 103,
+        "name": "Hawker"
+      },
+      "type": {
+        "id": 0,
+        "name": "Default"
+      },
+      "logo_url": null
+    },
+    {
       "id": "6c4dc028-c30c-458c-9f08-e1622953f083",
       "certificate_number": "EEHK20240000924",
       "name": "MUNCHI PANCAKES(S38) @ WOODLEIGH VILLAGE HAWKER CENTRE",
@@ -22543,6 +22660,54 @@
       "logo_url": null
     },
     {
+      "id": "afbb876d-8289-404f-b3ff-fb04b14b9fbb",
+      "certificate_number": "EEHK25120000043",
+      "name": "Happiness Roasted Delight",
+      "address": "2 ANG MO KIO DRIVE (S8) @ Central Delights ITE College Central #04-04 ITE COLLEGE CENTRAL 567720",
+      "postal_code": "567720",
+      "coordinates": {
+        "lat": 1.3777,
+        "lng": 103.8564
+      },
+      "scheme": {
+        "id": 100,
+        "name": "Eating Establishment"
+      },
+      "sub_scheme": {
+        "id": 103,
+        "name": "Hawker"
+      },
+      "type": {
+        "id": 0,
+        "name": "Default"
+      },
+      "logo_url": null
+    },
+    {
+      "id": "e9a33dc4-1c73-4279-a87b-3fdd6ed1d1b9",
+      "certificate_number": "EEHK25120000044",
+      "name": "Happiness Chicken Rice",
+      "address": "1 JURONG EAST STREET 21 Stall No 7 @ Fork & Spoon Ng Teng Fong General Hospital #02-01A, #02-01B NG TENG FONG GENERAL HOSPITAL (TOWER B) 609606",
+      "postal_code": "609606",
+      "coordinates": {
+        "lat": 1.334,
+        "lng": 103.7452
+      },
+      "scheme": {
+        "id": 100,
+        "name": "Eating Establishment"
+      },
+      "sub_scheme": {
+        "id": 103,
+        "name": "Hawker"
+      },
+      "type": {
+        "id": 0,
+        "name": "Default"
+      },
+      "logo_url": null
+    },
+    {
       "id": "13b52bb7-3406-44de-add2-610b94fb9303",
       "certificate_number": "EEHK25120000048",
       "name": "Manna Grill Pasta Burger Pizza",
@@ -25020,30 +25185,6 @@
       "coordinates": {
         "lat": 1.3231,
         "lng": 103.7639
-      },
-      "scheme": {
-        "id": 100,
-        "name": "Eating Establishment"
-      },
-      "sub_scheme": {
-        "id": 103,
-        "name": "Hawker"
-      },
-      "type": {
-        "id": 0,
-        "name": "Default"
-      },
-      "logo_url": null
-    },
-    {
-      "id": "0b14edbc-79ce-41c0-be19-0db857291c69",
-      "certificate_number": "EEHK26030000075",
-      "name": "Al Madina Famous Prata Corner",
-      "address": "59 NEW UPPER CHANGI ROAD #01-1248 461059",
-      "postal_code": "461059",
-      "coordinates": {
-        "lat": 1.3241,
-        "lng": 103.9407
       },
       "scheme": {
         "id": 100,
@@ -32608,6 +32749,30 @@
       "logo_url": null
     },
     {
+      "id": "26e73b76-d651-47c4-a693-7cbc5e378499",
+      "certificate_number": "EEHK26120000086",
+      "name": "HONG LE JAPAN & KOREAN CUISINE",
+      "address": "418 NORTHSHORE DRIVE #02-07 NORTHSHORE PLAZA II, BAGUS BY KOPITIAM (STALL 03) 820418",
+      "postal_code": "820418",
+      "coordinates": {
+        "lat": 1.418,
+        "lng": 103.9013
+      },
+      "scheme": {
+        "id": 100,
+        "name": "Eating Establishment"
+      },
+      "sub_scheme": {
+        "id": 103,
+        "name": "Hawker"
+      },
+      "type": {
+        "id": 0,
+        "name": "Default"
+      },
+      "logo_url": null
+    },
+    {
       "id": "e2c85509-8e43-4afe-8fb3-7a36410e330d",
       "certificate_number": "EEHN20070011366",
       "name": "Fitra Hainanese Chicken Rice (S15)@Food Republic 313 Somerset",
@@ -34615,6 +34780,30 @@
       "logo_url": null
     },
     {
+      "id": "72645ac7-05c5-450e-911e-64ed2ed7228c",
+      "certificate_number": "EEHN21080012650",
+      "name": "Roasted Delights (S1) @ Foodgle ITE CentralAMK",
+      "address": "2 Ang Mo Kio Drive #01-14 ITE College Central, Stall 1 567720",
+      "postal_code": "567720",
+      "coordinates": {
+        "lat": 1.3777,
+        "lng": 103.8564
+      },
+      "scheme": {
+        "id": 100,
+        "name": "Eating Establishment"
+      },
+      "sub_scheme": {
+        "id": 103,
+        "name": "Hawker"
+      },
+      "type": {
+        "id": 0,
+        "name": "Default"
+      },
+      "logo_url": null
+    },
+    {
       "id": "7004a968-a678-4a6f-981a-ad2b763ef095",
       "certificate_number": "EEHN21090012660",
       "name": "Sinaran Seafood(S3) @ LW Eating House",
@@ -36159,6 +36348,30 @@
       "coordinates": {
         "lat": 1.362,
         "lng": 103.9903
+      },
+      "scheme": {
+        "id": 100,
+        "name": "Eating Establishment"
+      },
+      "sub_scheme": {
+        "id": 103,
+        "name": "Hawker"
+      },
+      "type": {
+        "id": 0,
+        "name": "Default"
+      },
+      "logo_url": null
+    },
+    {
+      "id": "85dcaca4-83e8-4893-9baa-0800a5aa3623",
+      "certificate_number": "EEHN22020013169",
+      "name": "Chicken Rice (S7)@Fork & Spoon Woodlands Mart",
+      "address": "768 WOODLANDS AVENUE 6 #01-30/32 WOODLANDS MART, Stall 7 730768",
+      "postal_code": "730768",
+      "coordinates": {
+        "lat": 1.4457,
+        "lng": 103.7982
       },
       "scheme": {
         "id": 100,
@@ -55412,30 +55625,6 @@
     },
     {
       "id": "04a22cc8-410f-41ad-977c-224cb8a85e4c",
-      "certificate_number": "EERN22020013516",
-      "name": "Long John Silver's",
-      "address": "1 JURONG WEST CENTRAL 2 #03-09/10 /11, JURONG POINT 648886",
-      "postal_code": "648886",
-      "coordinates": {
-        "lat": 1.3396,
-        "lng": 103.7067
-      },
-      "scheme": {
-        "id": 100,
-        "name": "Eating Establishment"
-      },
-      "sub_scheme": {
-        "id": 106,
-        "name": "Restaurant"
-      },
-      "type": {
-        "id": 0,
-        "name": "Default"
-      },
-      "logo_url": null
-    },
-    {
-      "id": "04a22cc8-410f-41ad-977c-224cb8a85e4c",
       "certificate_number": "EERN22020013517",
       "name": "Long John Silver's",
       "address": "18 Tai Seng Street #01-31/32 Mapletree 18 539775",
@@ -55491,30 +55680,6 @@
       "coordinates": {
         "lat": 1.4296,
         "lng": 103.836
-      },
-      "scheme": {
-        "id": 100,
-        "name": "Eating Establishment"
-      },
-      "sub_scheme": {
-        "id": 106,
-        "name": "Restaurant"
-      },
-      "type": {
-        "id": 0,
-        "name": "Default"
-      },
-      "logo_url": null
-    },
-    {
-      "id": "04a22cc8-410f-41ad-977c-224cb8a85e4c",
-      "certificate_number": "EERN22020013531",
-      "name": "Long John Silver's",
-      "address": "6 WOODLANDS SQUARE #B2-19 WOODS SQUARE 737737",
-      "postal_code": "737737",
-      "coordinates": {
-        "lat": 1.4351,
-        "lng": 103.786
       },
       "scheme": {
         "id": 100,
@@ -62227,30 +62392,6 @@
       "logo_url": null
     },
     {
-      "id": "26419664-614b-4de2-ae02-a63d585f062f",
-      "certificate_number": "EERT20230001172",
-      "name": "TUK TUK CHA",
-      "address": "10 PAYA LEBAR ROAD #01-K4 PLQ MALL 409057",
-      "postal_code": "409057",
-      "coordinates": {
-        "lat": 1.3176,
-        "lng": 103.8928
-      },
-      "scheme": {
-        "id": 100,
-        "name": "Eating Establishment"
-      },
-      "sub_scheme": {
-        "id": 106,
-        "name": "Restaurant"
-      },
-      "type": {
-        "id": 0,
-        "name": "Default"
-      },
-      "logo_url": null
-    },
-    {
       "id": "008ded89-78a7-4d68-8a1e-8fdc67f56423",
       "certificate_number": "EERT20230001176",
       "name": "Encik Tan",
@@ -63561,30 +63702,6 @@
       "coordinates": {
         "lat": 1.4102,
         "lng": 103.9061
-      },
-      "scheme": {
-        "id": 100,
-        "name": "Eating Establishment"
-      },
-      "sub_scheme": {
-        "id": 106,
-        "name": "Restaurant"
-      },
-      "type": {
-        "id": 0,
-        "name": "Default"
-      },
-      "logo_url": null
-    },
-    {
-      "id": "606d294c-88b9-43ef-88f9-4e099b71c39b",
-      "certificate_number": "EERT20240000133",
-      "name": "FLIPPER'S",
-      "address": "3 GATEWAY DRIVE #01-42 WESTGATE 608532",
-      "postal_code": "608532",
-      "coordinates": {
-        "lat": 1.3341,
-        "lng": 103.7427
       },
       "scheme": {
         "id": 100,
@@ -71393,6 +71510,30 @@
       "certificate_number": "EERT20250000524",
       "name": "Tang Tea House",
       "address": "5 CHANGI VILLAGE ROAD #01-2001 500005",
+      "postal_code": "500005",
+      "coordinates": {
+        "lat": 1.3889,
+        "lng": 103.9868
+      },
+      "scheme": {
+        "id": 100,
+        "name": "Eating Establishment"
+      },
+      "sub_scheme": {
+        "id": 106,
+        "name": "Restaurant"
+      },
+      "type": {
+        "id": 0,
+        "name": "Default"
+      },
+      "logo_url": null
+    },
+    {
+      "id": "54f70f82-8f91-4abd-b2d4-70a6cb9cec1f",
+      "certificate_number": "EERT20250000530",
+      "name": "DYNAMIC DINING HOUSE",
+      "address": "5 CHANGI VILLAGE ROAD #01-2041 500005",
       "postal_code": "500005",
       "coordinates": {
         "lat": 1.3889,
@@ -82435,6 +82576,30 @@
       "logo_url": null
     },
     {
+      "id": "5bc4848b-7a5e-4fd2-a546-51d24a555c65",
+      "certificate_number": "EERT26110000067",
+      "name": "ZUS COFFEE",
+      "address": "90 HOUGANG AVENUE 10 #03-14A HOUGANG MALL 538766",
+      "postal_code": "538766",
+      "coordinates": {
+        "lat": 1.3725,
+        "lng": 103.8938
+      },
+      "scheme": {
+        "id": 100,
+        "name": "Eating Establishment"
+      },
+      "sub_scheme": {
+        "id": 106,
+        "name": "Restaurant"
+      },
+      "type": {
+        "id": 0,
+        "name": "Default"
+      },
+      "logo_url": null
+    },
+    {
       "id": "6941b78e-78fa-4fa5-9739-a7b130897b4a",
       "certificate_number": "EERT26110000068",
       "name": "Kaka's House of Padang",
@@ -82443,6 +82608,30 @@
       "coordinates": {
         "lat": 1.3167,
         "lng": 103.9024
+      },
+      "scheme": {
+        "id": 100,
+        "name": "Eating Establishment"
+      },
+      "sub_scheme": {
+        "id": 106,
+        "name": "Restaurant"
+      },
+      "type": {
+        "id": 0,
+        "name": "Default"
+      },
+      "logo_url": null
+    },
+    {
+      "id": "213fca37-45af-445e-b285-ee6f9b583390",
+      "certificate_number": "EERT26110000069",
+      "name": "Pepper Lunch",
+      "address": "90 HOUGANG AVENUE 10 #03-11 HOUGANG MALL 538766",
+      "postal_code": "538766",
+      "coordinates": {
+        "lat": 1.3725,
+        "lng": 103.8938
       },
       "scheme": {
         "id": 100,
@@ -83067,6 +83256,30 @@
       "type": {
         "id": 1,
         "name": "Virtual Brand"
+      },
+      "logo_url": null
+    },
+    {
+      "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+      "certificate_number": "EERT26120000072",
+      "name": "SUBWAY",
+      "address": "238 THOMSON ROAD #02-29 NOVENA SQUARE 307683",
+      "postal_code": "307683",
+      "coordinates": {
+        "lat": 1.3202,
+        "lng": 103.8438
+      },
+      "scheme": {
+        "id": 100,
+        "name": "Eating Establishment"
+      },
+      "sub_scheme": {
+        "id": 106,
+        "name": "Restaurant"
+      },
+      "type": {
+        "id": 0,
+        "name": "Default"
       },
       "logo_url": null
     },
@@ -91147,30 +91360,6 @@
       "logo_url": null
     },
     {
-      "id": "e8dc840f-dd53-44b7-aa87-a55888ddd031",
-      "certificate_number": "EESB20240001128",
-      "name": "TUK TUK CHA EXPRESS",
-      "address": "10 TAMPINES CENTRAL 1 #B1-k3 TAMPINES ONE 529536",
-      "postal_code": "529536",
-      "coordinates": {
-        "lat": 1.3543,
-        "lng": 103.9451
-      },
-      "scheme": {
-        "id": 100,
-        "name": "Eating Establishment"
-      },
-      "sub_scheme": {
-        "id": 108,
-        "name": "Snack Bar / Bakery"
-      },
-      "type": {
-        "id": 0,
-        "name": "Default"
-      },
-      "logo_url": null
-    },
-    {
       "id": "b2adac46-db3a-49ce-a519-0c4642c6717f",
       "certificate_number": "EESB20240001130",
       "name": "POLAR PUFFS & CAKES",
@@ -94518,6 +94707,54 @@
       "coordinates": {
         "lat": 1.3501,
         "lng": 103.7492
+      },
+      "scheme": {
+        "id": 100,
+        "name": "Eating Establishment"
+      },
+      "sub_scheme": {
+        "id": 108,
+        "name": "Snack Bar / Bakery"
+      },
+      "type": {
+        "id": 0,
+        "name": "Default"
+      },
+      "logo_url": null
+    },
+    {
+      "id": "4cc52548-1e19-4ba3-960a-317c01032865",
+      "certificate_number": "EESB25100000026",
+      "name": "CREME & CONE",
+      "address": "149 JOO CHIAT ROAD 427427",
+      "postal_code": "427427",
+      "coordinates": {
+        "lat": 1.313,
+        "lng": 103.9001
+      },
+      "scheme": {
+        "id": 100,
+        "name": "Eating Establishment"
+      },
+      "sub_scheme": {
+        "id": 108,
+        "name": "Snack Bar / Bakery"
+      },
+      "type": {
+        "id": 0,
+        "name": "Default"
+      },
+      "logo_url": null
+    },
+    {
+      "id": "4cc52548-1e19-4ba3-960a-317c01032865",
+      "certificate_number": "EESB25100000027",
+      "name": "CREME & CONE",
+      "address": "18 RAFFLES QUAY #01-7987 FORMER TELOK AYER MARKET (LAU PA SAT) 048582",
+      "postal_code": "048582",
+      "coordinates": {
+        "lat": 1.2806,
+        "lng": 103.8504
       },
       "scheme": {
         "id": 100,
@@ -98812,6 +99049,30 @@
       "logo_url": null
     },
     {
+      "id": "1eed1f4f-ce5c-431d-a4e7-e4f75c9602d9",
+      "certificate_number": "EESB26100000094",
+      "name": "NO",
+      "address": "11 TANJONG KATONG ROAD #B1-K5 KINEX 437157",
+      "postal_code": "437157",
+      "coordinates": {
+        "lat": 1.3146,
+        "lng": 103.8947
+      },
+      "scheme": {
+        "id": 100,
+        "name": "Eating Establishment"
+      },
+      "sub_scheme": {
+        "id": 108,
+        "name": "Snack Bar / Bakery"
+      },
+      "type": {
+        "id": 1,
+        "name": "Virtual Brand"
+      },
+      "logo_url": null
+    },
+    {
       "id": "70e911c7-0870-4e5d-a7b9-148e32eef628",
       "certificate_number": "EESB26100000096",
       "name": "Shinfuni",
@@ -99166,6 +99427,30 @@
       "logo_url": null
     },
     {
+      "id": "eac4ee95-a18c-4b71-9999-a22d314b11bf",
+      "certificate_number": "EESB26110000077",
+      "name": "MR BEAN",
+      "address": "103 YISHUN RING ROAD #01-53 760103",
+      "postal_code": "760103",
+      "coordinates": {
+        "lat": 1.4314,
+        "lng": 103.8289
+      },
+      "scheme": {
+        "id": 100,
+        "name": "Eating Establishment"
+      },
+      "sub_scheme": {
+        "id": 108,
+        "name": "Snack Bar / Bakery"
+      },
+      "type": {
+        "id": 0,
+        "name": "Default"
+      },
+      "logo_url": null
+    },
+    {
       "id": "da99f4e2-a7e5-4a67-bfb0-774ff8557be3",
       "certificate_number": "EESB26110000078",
       "name": "Maki-San",
@@ -99270,6 +99555,78 @@
       "coordinates": {
         "lat": 1.3261,
         "lng": 103.9296
+      },
+      "scheme": {
+        "id": 100,
+        "name": "Eating Establishment"
+      },
+      "sub_scheme": {
+        "id": 108,
+        "name": "Snack Bar / Bakery"
+      },
+      "type": {
+        "id": 0,
+        "name": "Default"
+      },
+      "logo_url": null
+    },
+    {
+      "id": "f74c56f1-9d32-4333-93ec-c7b939575e15",
+      "certificate_number": "EESB26120000067",
+      "name": "Ah B Bakery",
+      "address": "151 LORONG CHUAN #01-19 NEW TECH PARK 556741",
+      "postal_code": "556741",
+      "coordinates": {
+        "lat": 1.352,
+        "lng": 103.8607
+      },
+      "scheme": {
+        "id": 100,
+        "name": "Eating Establishment"
+      },
+      "sub_scheme": {
+        "id": 108,
+        "name": "Snack Bar / Bakery"
+      },
+      "type": {
+        "id": 0,
+        "name": "Default"
+      },
+      "logo_url": null
+    },
+    {
+      "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+      "certificate_number": "EESB26120000075",
+      "name": "SUBWAY",
+      "address": "180 ANG MO KIO AVENUE 8 NANYANG POLYTECHNIC (BLK A) 569830",
+      "postal_code": "569830",
+      "coordinates": {
+        "lat": 1.3794,
+        "lng": 103.8489
+      },
+      "scheme": {
+        "id": 100,
+        "name": "Eating Establishment"
+      },
+      "sub_scheme": {
+        "id": 108,
+        "name": "Snack Bar / Bakery"
+      },
+      "type": {
+        "id": 0,
+        "name": "Default"
+      },
+      "logo_url": null
+    },
+    {
+      "id": "b865b2c7-fef4-4a90-823a-e1fd0f138e96",
+      "certificate_number": "EESB26120000083",
+      "name": "PRIMADELI",
+      "address": "625 ELIAS ROAD #01-330 ELIAS MALL 510625",
+      "postal_code": "510625",
+      "coordinates": {
+        "lat": 1.3786,
+        "lng": 103.942
       },
       "scheme": {
         "id": 100,
@@ -101290,6 +101647,30 @@
       "logo_url": null
     },
     {
+      "id": "c5b38fac-a733-4598-bc05-c629fef059d1",
+      "certificate_number": "EESC26120000076",
+      "name": "Malay Kitchen @ Collins Aerospace Bedok (Mgd by Catering Corner)",
+      "address": "18 BEDOK SOUTH ROAD, STALL 3 469276",
+      "postal_code": "469276",
+      "coordinates": {
+        "lat": 1.3174,
+        "lng": 103.9308
+      },
+      "scheme": {
+        "id": 100,
+        "name": "Eating Establishment"
+      },
+      "sub_scheme": {
+        "id": 109,
+        "name": "Staff Canteen"
+      },
+      "type": {
+        "id": 0,
+        "name": "Default"
+      },
+      "logo_url": null
+    },
+    {
       "id": "2f284951-e0d2-424c-8c9a-56d544bb6556",
       "certificate_number": "EESN22030007699",
       "name": "Hot Bites (S5) @Teck Whye Primary School",
@@ -102018,6 +102399,30 @@
       "coordinates": {
         "lat": 1.3211,
         "lng": 103.89
+      },
+      "scheme": {
+        "id": 200,
+        "name": "Food Preparation Area"
+      },
+      "sub_scheme": {
+        "id": 202,
+        "name": "Catering Company"
+      },
+      "type": {
+        "id": 0,
+        "name": "Default"
+      },
+      "logo_url": null
+    },
+    {
+      "id": "3aebba9a-10df-4696-a991-541ce5afb408",
+      "certificate_number": "FPCA20230001281",
+      "name": "KINGS CATERING PTE. LTD.",
+      "address": "3020 UBI AVENUE 2 #04-105 KAMPONG UBI INDUSTRIAL ESTATE 408896",
+      "postal_code": "408896",
+      "coordinates": {
+        "lat": 1.328,
+        "lng": 103.8936
       },
       "scheme": {
         "id": 200,
@@ -103527,6 +103932,30 @@
       "coordinates": {
         "lat": 1.4283,
         "lng": 103.7992
+      },
+      "scheme": {
+        "id": 200,
+        "name": "Food Preparation Area"
+      },
+      "sub_scheme": {
+        "id": 202,
+        "name": "Catering Company"
+      },
+      "type": {
+        "id": 0,
+        "name": "Default"
+      },
+      "logo_url": null
+    },
+    {
+      "id": "e77b2256-a1df-4b3e-93f9-e24585d74c5f",
+      "certificate_number": "FPCA20250000834",
+      "name": "Sheik Allauddin Copper Pot Dum Biriyani Pte Ltd",
+      "address": "6 TUAS BAY WALK #02-01 637752",
+      "postal_code": "637752",
+      "coordinates": {
+        "lat": 1.3121,
+        "lng": 103.6312
       },
       "scheme": {
         "id": 200,
@@ -108612,6 +109041,54 @@
       "coordinates": {
         "lat": 1.2532,
         "lng": 103.8196
+      },
+      "scheme": {
+        "id": 200,
+        "name": "Food Preparation Area"
+      },
+      "sub_scheme": {
+        "id": 201,
+        "name": "Central Kitchen"
+      },
+      "type": {
+        "id": 0,
+        "name": "Default"
+      },
+      "logo_url": null
+    },
+    {
+      "id": "4cc52548-1e19-4ba3-960a-317c01032865",
+      "certificate_number": "FPCK26120000065",
+      "name": "CREME & CONE",
+      "address": "149 JOO CHIAT ROAD 427427",
+      "postal_code": "427427",
+      "coordinates": {
+        "lat": 1.313,
+        "lng": 103.9001
+      },
+      "scheme": {
+        "id": 200,
+        "name": "Food Preparation Area"
+      },
+      "sub_scheme": {
+        "id": 201,
+        "name": "Central Kitchen"
+      },
+      "type": {
+        "id": 0,
+        "name": "Default"
+      },
+      "logo_url": null
+    },
+    {
+      "id": "728c6614-8154-4437-8709-217d78ea4ea0",
+      "certificate_number": "FPCK26120000081",
+      "name": "HUI ORIENTAL PTE LTD",
+      "address": "171 KAMPONG AMPAT #05-06A KA FOODLINK 368330",
+      "postal_code": "368330",
+      "coordinates": {
+        "lat": 1.3358,
+        "lng": 103.8827
       },
       "scheme": {
         "id": 200,
