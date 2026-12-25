@@ -2,8 +2,8 @@
   "meta": {
     "source": "MUIS Mosque Directory",
     "source_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/",
-    "last_scraped": "2026-12-03",
-    "last_checked": "2026-12-24T02:01:46.034Z",
+    "last_scraped": "2026-12-25",
+    "last_checked": "2026-12-25T01:58:45.909Z",
     "total_count": 70
   },
   "mosques": [
@@ -63,22 +63,12 @@
       "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/abdul-gafoor/"
     },
     {
-      "slug": "abdul-hamid-kampung-pasiran",
-      "name": "Abdul Hamid Kampung Pasiran",
-      "address": "10 Gentle Road Singapore 309194",
-      "postal_code": "309194",
       "district": "North",
-      "phone": "62512729",
-      "email": null,
-      "website": null,
-      "description": "This old generation masjid built in 1932 in the Central part of the island serves the needs of office workers around Newton and Novena. With a capacity of 300, the masjid, which has retained much of its original structure, offers religious studies twice a week. Recently, a full-time imam (religious teacher) was employed to lead the five prayers in the masjid. It underwent major repair works in 1995.",
-      "features": [],
       "coordinates": {
         "lat": 1.3200022820931,
         "lng": 103.841044275779
       },
       "logo_url": "mosque-directory/logos/abdul-hamid-kampung-pasiran.png",
-      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/abdul-hamid-kampung-pasiran/",
       "nearest_mrt": [
         {
           "station": "Novena",
@@ -87,7 +77,17 @@
           ],
           "note": "7 min walk (450 m)"
         }
-      ]
+      ],
+      "slug": "abdul-hamid-kampung-pasiran",
+      "name": "Abdul Hamid Kampung Pasiran",
+      "address": "10 Gentle Road Singapore 309194",
+      "postal_code": "309194",
+      "phone": "62512729",
+      "email": "info@mahkp.org.sg",
+      "website": null,
+      "description": "This old generation masjid built in 1932 in the Central part of the island serves the needs of office workers around Newton and Novena. With a capacity of 300, the masjid, which has retained much of its original structure, offers religious studies twice a week. Recently, a full-time imam (religious teacher) was employed to lead the five prayers in the masjid. It underwent major repair works in 1995.",
+      "features": [],
+      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/abdul-hamid-kampung-pasiran/"
     },
     {
       "slug": "ahmad",
@@ -130,43 +130,33 @@
       "instagram_url": "https://www.instagram.com/masjid_ahmad_ibrahim/"
     },
     {
-      "slug": "al-abdul-razak",
-      "name": "Al-Abdul Razak",
-      "address": "30 Jalan Ismail Singapore 419285",
-      "postal_code": "419285",
       "district": "East",
-      "phone": "68468404",
-      "email": "admin@abdrazak.mosque.org.sg",
-      "website": "http://www.alabdulrazak.com/",
-      "description": "Nested amidst the private house of the well-to-do Malays in the East, this old generation masjid was built in 1965. The masjid with a capacity of 300, underwent minor renovations in 1997 to include additional facilities. It has a full-time imam (religious teacher) and noja (masjid helper). Religious classes are held on an ad-hoc basis. There are religious classes for the ladies every Thursday evening. Classes for the men are held every Friday evening.",
-      "features": [
-        "Zakat Collection Centre"
-      ],
       "coordinates": {
         "lat": 1.32339895187489,
         "lng": 103.907302807628
       },
       "logo_url": "mosque-directory/logos/al-abdul-razak.png",
-      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/al-abdul-razak/",
-      "instagram_url": "https://www.instagram.com/alabdulrazakmosque/"
+      "instagram_url": "https://www.instagram.com/alabdulrazakmosque/",
+      "slug": "al-abdul-razak",
+      "name": "Al-Abdul Razak",
+      "address": "30 Jalan Ismail Singapore 419285",
+      "postal_code": "419285",
+      "phone": "68468404",
+      "email": "admin@abdrazak.mosque.sg",
+      "website": "http://www.alabdulrazak.com/",
+      "description": "Nested amidst the private house of the well-to-do Malays in the East, this old generation masjid was built in 1965. The masjid with a capacity of 300, underwent minor renovations in 1997 to include additional facilities. It has a full-time imam (religious teacher) and noja (masjid helper). Religious classes are held on an ad-hoc basis. There are religious classes for the ladies every Thursday evening. Classes for the men are held every Friday evening.",
+      "features": [
+        "Zakat Collection Centre"
+      ],
+      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/al-abdul-razak/"
     },
     {
-      "slug": "al-abrar",
-      "name": "Al-Abrar",
-      "address": "192 Telok Ayer Street Singapore 068635",
-      "postal_code": "068635",
       "district": "South",
-      "phone": "62206306",
-      "email": null,
-      "website": null,
-      "description": "The masjid, which bears the imprint of South Indian architecture in its narrow frontages, which are defined by two minaret-style towers, was founded in 1827. But it was only in 1855, that a formal building was set up. In 1974, the old generation masjid located in Central Singapore was gazetted as one of the national monuments. With a capacity of 500, it serves the needs of office workers in the Shenton Road area. Unlike neighbourhood masjids, which spring to life in the evening, this masjid is relatively quiet except for its occasional Tafsir Al-Quran (Al-Quran interpretation) courses.",
-      "features": [],
       "coordinates": {
         "lat": 1.28032210562498,
         "lng": 103.847216983935
       },
       "logo_url": null,
-      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/al-abrar/",
       "nearest_mrt": [
         {
           "station": "Telok Ayer",
@@ -175,7 +165,17 @@
           ],
           "note": "4 min walk (270 m)"
         }
-      ]
+      ],
+      "slug": "al-abrar",
+      "name": "Al-Abrar",
+      "address": "192 Telok Ayer Street Singapore 068635",
+      "postal_code": "068635",
+      "phone": "89707494",
+      "email": "info@alabrar.sg",
+      "website": null,
+      "description": "The masjid, which bears the imprint of South Indian architecture in its narrow frontages, which are defined by two minaret-style towers, was founded in 1827. But it was only in 1855, that a formal building was set up. In 1974, the old generation masjid located in Central Singapore was gazetted as one of the national monuments. With a capacity of 500, it serves the needs of office workers in the Shenton Road area. Unlike neighbourhood masjids, which spring to life in the evening, this masjid is relatively quiet except for its occasional Tafsir Al-Quran (Al-Quran interpretation) courses.",
+      "features": [],
+      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/al-abrar/"
     },
     {
       "slug": "al-amin",
@@ -236,26 +236,12 @@
       ]
     },
     {
-      "slug": "al-falah",
-      "name": "Al-Falah",
-      "address": "22 Bideford Road #01-01 Singapore 229923",
-      "postal_code": "229923",
       "district": "South",
-      "phone": "62353172",
-      "email": "alfalah@alfalah.mosque.org.sg",
-      "website": "http://www.alfalah.org.sg",
-      "description": "Located a mere two-minute walk from busy Orchard Road, the masjid is unique for it is housed in the basement of a commercial building. While it has little architecture to speak of, it is an important religious icon in the bustling town area and serves the needs of workers in the nearby offices and departmental stores. Built in 1987, it can accommodate up to 1500 people. Its forte is in its strong youth movement and family development unit. The masjid organizes youth camps and expeditions to nearby countries.",
-      "features": [
-        "Zakat Collection Centre",
-        "Barrier-free features",
-        "Adult Islamic Learning"
-      ],
       "coordinates": {
         "lat": 1.3037754296615,
         "lng": 103.836653682351
       },
       "logo_url": "mosque-directory/logos/al-falah.png",
-      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/al-falah/",
       "instagram_url": "https://www.instagram.com/alfalah.sg/",
       "nearest_mrt": [
         {
@@ -273,47 +259,61 @@
           ],
           "note": "8 min walk (550 m)"
         }
-      ]
+      ],
+      "slug": "al-falah",
+      "name": "Al-Falah",
+      "address": "22 Bideford Road #01-01 Singapore 229923",
+      "postal_code": "229923",
+      "phone": "62353172",
+      "email": "info@alfalah.sg",
+      "website": "http://www.alfalah.org.sg",
+      "description": "Located a mere two-minute walk from busy Orchard Road, the masjid is unique for it is housed in the basement of a commercial building. While it has little architecture to speak of, it is an important religious icon in the bustling town area and serves the needs of workers in the nearby offices and departmental stores. Built in 1987, it can accommodate up to 1500 people. Its forte is in its strong youth movement and family development unit. The masjid organizes youth camps and expeditions to nearby countries.",
+      "features": [
+        "Zakat Collection Centre",
+        "Barrier-free features",
+        "Adult Islamic Learning"
+      ],
+      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/al-falah/"
     },
     {
-      "slug": "al-firdaus",
-      "name": "Al-Firdaus",
-      "address": "11 Jalan Ibadat Singapore 698955",
-      "postal_code": "698955",
       "district": "West",
-      "phone": "67646334",
-      "email": "alfirdaus@alfirdaus.mosque.org.sg",
-      "website": "https://www.masjidalfirdaus.sg/",
-      "description": "This old generation masjid was built in 1962, off Choa Chu Kang road.  In 1999, it was rebuilt. Today, it can accommodate up to 200 people, providing religious classes for adults and serving the needs of the nearby residents.",
-      "features": [
-        "aLIVE Islamic Learning"
-      ],
       "coordinates": {
         "lat": 1.37496290426076,
         "lng": 103.71645968696
       },
       "logo_url": "mosque-directory/logos/al-firdaus.png",
-      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/al-firdaus/",
-      "instagram_url": "https://www.instagram.com/alfirdausmosquesg/"
+      "instagram_url": "https://www.instagram.com/alfirdausmosquesg/",
+      "slug": "al-firdaus",
+      "name": "Al-Firdaus",
+      "address": "11 Jalan Ibadat Singapore 698955",
+      "postal_code": "698955",
+      "phone": "67646334",
+      "email": "info@alfirdaus.mosque.sg",
+      "website": null,
+      "description": "This old generation masjid was built in 1962, off Choa Chu Kang road.  In 1999, it was rebuilt. Today, it can accommodate up to 200 people, providing religious classes for adults and serving the needs of the nearby residents.",
+      "features": [
+        "aLIVE Islamic Learning"
+      ],
+      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/al-firdaus/"
     },
     {
-      "slug": "al-huda",
-      "name": "Al-Huda",
-      "address": "34 Jalan Haji Alias Singapore 268534",
-      "postal_code": "268534",
       "district": "West",
-      "phone": "64684844",
-      "email": null,
-      "website": "http://www.alhuda.sg/",
-      "description": "In the past, this old generation masjid served the needs of residents living in the Malay kampung near Sixth Avenue, Bukit Timah. With resettlement, the masjid located in the Central area now serves the workers in Bukit Timah area and some residents nearby. Built in 1966, the masjid, which can accommodate up to 400 people, has undergone several renovations. Its activities are confined to daily and Friday prayers as well as celebrations of Islamic festivities.",
-      "features": [],
       "coordinates": {
         "lat": 1.32318810145539,
         "lng": 103.794916529327
       },
       "logo_url": "mosque-directory/logos/al-huda.png",
-      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/al-huda/",
-      "instagram_url": "https://www.instagram.com/masjidalhudasg/"
+      "instagram_url": "https://www.instagram.com/masjidalhudasg/",
+      "slug": "al-huda",
+      "name": "Al-Huda",
+      "address": "34 Jalan Haji Alias Singapore 268534",
+      "postal_code": "268534",
+      "phone": "64684844",
+      "email": "admin@alhuda.sg",
+      "website": "http://www.alhuda.sg/",
+      "description": "In the past, this old generation masjid served the needs of residents living in the Malay kampung near Sixth Avenue, Bukit Timah. With resettlement, the masjid located in the Central area now serves the workers in Bukit Timah area and some residents nearby. Built in 1966, the masjid, which can accommodate up to 400 people, has undergone several renovations. Its activities are confined to daily and Friday prayers as well as celebrations of Islamic festivities.",
+      "features": [],
+      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/al-huda/"
     },
     {
       "slug": "al-iman",
@@ -341,27 +341,9 @@
       "instagram_url": "https://www.instagram.com/alimanmosque/"
     },
     {
-      "slug": "al-islah",
-      "name": "Al-Islah",
-      "address": "30, Punggol Field Singapore 828812",
-      "postal_code": "828812",
       "district": "East",
-      "phone": "63125194",
-      "email": "info@islah.mosque.org.sg",
-      "website": "https://alislah.sg",
-      "description": "Al-Islah Mosque is the second mosque built under Phase 4 of the Mosque Building Programme. With its capacity for 4,000 congregants, Al-Islah Mosque will be able to serve the growing Muslim community in Punggol and the surrounding neighbourhoods, as well as ease the prayer space crunch on Fridays and Eid for Muslims in the eastern part of Singapore.",
-      "features": [
-        "Zakat Collection Centre",
-        "Barrier-free features",
-        "aLIVE Islamic Learning",
-        "Adult Islamic Learning"
-      ],
-      "coordinates": {
-        "lat": 1.40124380624977,
-        "lng": 103.901498997391
-      },
+      "coordinates": null,
       "logo_url": "mosque-directory/logos/al-islah.png",
-      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/al-islah/",
       "instagram_url": "https://www.instagram.com/alislahmosque/",
       "nearest_mrt": [
         {
@@ -371,7 +353,22 @@
           ],
           "note": "8 min walk (600 m)"
         }
-      ]
+      ],
+      "slug": "al-islah",
+      "name": "Al-Islah",
+      "address": "30 Punggol Field Singapore 828812",
+      "postal_code": "828812",
+      "phone": "63125174",
+      "email": "info@islah.mosque.org.sg",
+      "website": "https://alislah.sg",
+      "description": "Al-Islah Mosque is the second mosque built under Phase 4 of the Mosque Building Programme. With its capacity for 4,000 congregants, Al-Islah Mosque will be able to serve the growing Muslim community in Punggol and the surrounding neighbourhoods, as well as ease the prayer space crunch on Fridays and Eid for Muslims in the eastern part of Singapore.",
+      "features": [
+        "Zakat Collection Centre",
+        "Barrier-free features",
+        "aLIVE Islamic Learning",
+        "Adult Islamic Learning"
+      ],
+      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/al-islah/"
     },
     {
       "slug": "al-istighfar",
@@ -399,13 +396,19 @@
       "instagram_url": "https://www.instagram.com/mediaistighfar/"
     },
     {
+      "district": "North",
+      "coordinates": {
+        "lat": 1.36920169650272,
+        "lng": 103.875626645957
+      },
+      "logo_url": "mosque-directory/logos/al-istiqamah.png",
+      "instagram_url": "https://www.instagram.com/alistiqamah.mosque/",
       "slug": "al-istiqamah",
       "name": "Al-Istiqamah",
       "address": "2 Serangoon North Avenue 2 Singapore 555876",
       "postal_code": "555876",
-      "district": "North",
       "phone": "62814287",
-      "email": "feedback@alistiqamah.mosque.org.sg",
+      "email": "info@alistiqamah.sg",
       "website": null,
       "description": "At one glance, the masjid blends the architectural flavours of buildings in the Middle East, Nusantra and Mauritius. Its structure stands proudly amidst the housing estate in Serangoon. One of the newest masjids under the Mosque Building Fund, it was completed in May 1999 and can accommodate up to 3300 people at any given time.",
       "features": [
@@ -415,13 +418,7 @@
         "Adult Islamic Learning",
         "Social Development Mosque (for MUIS Social Assistance)"
       ],
-      "coordinates": {
-        "lat": 1.36920169650272,
-        "lng": 103.875626645957
-      },
-      "logo_url": "mosque-directory/logos/al-istiqamah.png",
-      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/al-istiqamah/",
-      "instagram_url": "https://www.instagram.com/alistiqamah.mosque/"
+      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/al-istiqamah/"
     },
     {
       "slug": "alkaff-kampung-melayu",
@@ -512,28 +509,12 @@
       "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/al-khair/"
     },
     {
-      "slug": "al-mawaddah",
-      "name": "Al-Mawaddah",
-      "address": "151 Compassvale Bow Singapore 544997",
-      "postal_code": "544997",
       "district": "East",
-      "phone": "64890224",
-      "email": "info@almawaddah.mosque.org.sg",
-      "website": "https://almawaddah.sg",
-      "description": "This Phase 4 mosque was built to cater to the large demographic of young families in the Buangkok and Sengkang area. Aside from it's numerous family friendly features for the young and the old, it also boasts a number of environmentally-friendly features that are energy-conserving. Due to this mosque has attained the Greenmark Certification from the Building and Construction Authority.",
-      "features": [
-        "Zakat Collection Centre",
-        "Barrier-free features",
-        "aLIVE Islamic Learning",
-        "Adult Islamic Learning",
-        "Social Development Mosque (for MUIS Social Assistance)"
-      ],
       "coordinates": {
         "lat": 1.38344130978082,
         "lng": 103.890251310012
       },
       "logo_url": "mosque-directory/logos/al-mawaddah.png",
-      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/al-mawaddah/",
       "instagram_url": "https://www.instagram.com/almawaddah.sg/",
       "nearest_mrt": [
         {
@@ -543,7 +524,23 @@
           ],
           "note": "7 min walk (550 m)"
         }
-      ]
+      ],
+      "slug": "al-mawaddah",
+      "name": "Al-Mawaddah",
+      "address": "151 Compassvale Bow Singapore 544997",
+      "postal_code": "544997",
+      "phone": "64890224",
+      "email": "info@almawaddah.mosque.sg",
+      "website": null,
+      "description": "This Phase 4 mosque was built to cater to the large demographic of young families in the Buangkok and Sengkang area. Aside from it's numerous family friendly features for the young and the old, it also boasts a number of environmentally-friendly features that are energy-conserving. Due to this mosque has attained the Greenmark Certification from the Building and Construction Authority.",
+      "features": [
+        "Zakat Collection Centre",
+        "Barrier-free features",
+        "aLIVE Islamic Learning",
+        "Adult Islamic Learning",
+        "Social Development Mosque (for MUIS Social Assistance)"
+      ],
+      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/al-mawaddah/"
     },
     {
       "slug": "al-mukminin",
@@ -571,28 +568,12 @@
       "instagram_url": "https://www.instagram.com/almukmininmosque/"
     },
     {
-      "slug": "al-muttaqin",
-      "name": "Al-Muttaqin",
-      "address": "5140 Ang Mo Kio Avenue 6 Singapore 569844",
-      "postal_code": "569844",
       "district": "North",
-      "phone": "64547472",
-      "email": "info@almuttaqin.mosque.org.sg",
-      "website": "http://www.almuttaqinmosque.sg",
-      "description": "Masjid Al-Muttaqin is the fifth mosque completed under the Mosque Building Fund Scheme Phase I. The mosque's official ground-breaking ceremony was officiated by Mr Syed Ali Redha Alsagoff, Chairman of Lembaga Biasiswa Kenangan Maulud, on 29th April 1979. It was officially opened on 21st September 1980 by the late Mr Rahmat Kenap (MP for Geylang Serai). The chosen name Al-Muttaqin refers to the pious people who are ever aware of God the Almighty. Located in central Singapore, the mosque serves residents of Ang Mo Kio housing estates and accommodates up to 3,500 worshippers. It also offers part-time religious classes (aLIVE Madrasah), Kindergarten and structured Al-Quran learning programmes.",
-      "features": [
-        "Zakat Collection Centre",
-        "Barrier-free features",
-        "aLIVE Islamic Learning",
-        "Adult Islamic Learning",
-        "Social Development Mosque (for MUIS Social Assistance)"
-      ],
       "coordinates": {
         "lat": 1.37052179748946,
         "lng": 103.845904790885
       },
       "logo_url": "mosque-directory/logos/al-muttaqin.png",
-      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/al-muttaqin/",
       "instagram_url": "https://www.instagram.com/almuttaqinsg/",
       "nearest_mrt": [
         {
@@ -602,7 +583,23 @@
           ],
           "note": "15 min walk (1.0 km)"
         }
-      ]
+      ],
+      "slug": "al-muttaqin",
+      "name": "Al-Muttaqin",
+      "address": "5140 Ang Mo Kio Avenue 6 Singapore 569844",
+      "postal_code": "569844",
+      "phone": "64547472",
+      "email": "info@almuttaqin.mosque.sg",
+      "website": "https://almuttaqinmosque.sg/",
+      "description": "Masjid Al-Muttaqin is the fifth mosque completed under the Mosque Building Fund Scheme Phase I. The mosque's official ground-breaking ceremony was officiated by Mr Syed Ali Redha Alsagoff, Chairman of Lembaga Biasiswa Kenangan Maulud, on 29th April 1979. It was officially opened on 21st September 1980 by the late Mr Rahmat Kenap (MP for Geylang Serai). The chosen name Al-Muttaqin refers to the pious people who are ever aware of God the Almighty. Located in central Singapore, the mosque serves residents of Ang Mo Kio housing estates and accommodates up to 3,500 worshippers. It also offers part-time religious classes (aLIVE Madrasah), Kindergarten and structured Al-Quran learning programmes.",
+      "features": [
+        "Zakat Collection Centre",
+        "Barrier-free features",
+        "aLIVE Islamic Learning",
+        "Adult Islamic Learning",
+        "Social Development Mosque (for MUIS Social Assistance)"
+      ],
+      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/al-muttaqin/"
     },
     {
       "district": "East",
@@ -627,24 +624,12 @@
       "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/al-taqua/"
     },
     {
-      "slug": "angullia",
-      "name": "Angullia",
-      "address": "265 Serangoon Road Singapore 218099",
-      "postal_code": "218099",
       "district": "South",
-      "phone": "62951478",
-      "email": "info@angulliamosque.com.sg",
-      "website": "http://www.angulliamosque.com.sg/",
-      "description": "Masjid Angullia has its niche in attracting a wide range of nationalities. First built on Wakaf land, bequeathed by MSE Angullia in 1890, the mosque was then rebuilt in 1970 with funds from public and the MSE Angullia Wakaf. Located along one of Singapore’s busiest roads in the Central district, the mosque now serves the workers and shoppers in the Little India area. After its $6.3 million revamp in early 2020, the new look of the mosque maintains its North Indian architecture. Its iconic Gatehouse is the only original structure standing from 1890, now gazetted as Conserved Structure.",
-      "features": [
-        "Barrier-free features"
-      ],
       "coordinates": {
         "lat": 1.31062088761784,
         "lng": 103.854074058344
       },
       "logo_url": "mosque-directory/logos/angullia.png",
-      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/angullia/",
       "instagram_url": "https://www.instagram.com/angulliamosque.sg/",
       "nearest_mrt": [
         {
@@ -654,30 +639,27 @@
           ],
           "note": "4 min walk (300 m)"
         }
-      ]
+      ],
+      "slug": "angullia",
+      "name": "Angullia",
+      "address": "265 Serangoon Road Singapore 218099",
+      "postal_code": "218099",
+      "phone": "62951478",
+      "email": "info@angulliamosque.sg",
+      "website": "http://www.angulliamosque.com.sg/",
+      "description": "Masjid Angullia has its niche in attracting a wide range of nationalities. First built on Wakaf land, bequeathed by MSE Angullia in 1890, the mosque was then rebuilt in 1970 with funds from public and the MSE Angullia Wakaf. Located along one of Singapore’s busiest roads in the Central district, the mosque now serves the workers and shoppers in the Little India area. After its $6.3 million revamp in early 2020, the new look of the mosque maintains its North Indian architecture. Its iconic Gatehouse is the only original structure standing from 1890, now gazetted as Conserved Structure.",
+      "features": [
+        "Barrier-free features"
+      ],
+      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/angullia/"
     },
     {
-      "slug": "an-nahdhah",
-      "name": "An-Nahdhah",
-      "address": "9A Bishan Street 14 Singapore 579786",
-      "postal_code": "579786",
       "district": "North",
-      "phone": "63543138",
-      "email": "info@annahdhah.mosque.org.sg",
-      "website": "https://www.annahdhah.org/",
-      "description": "This mosque is the sixth one to be built under Phase III of the Mosque Building Fund programme to serve the needs of the Muslim community around the Bishan area. The mosque can accommodate about 4,000 people and was opened to the public on 6th January 2006. The mosque complex also houses MUIS's Harmony Centre where visitors could learn of the Muslim Community and Islam as practiced in multi-cultural Singapore. Being the first of its kind in a Singapore mosque, the 2-storey Harmony Centre showcases exhibits, artifacts and information on Islamic civilisation and lifestyle. Contemporary issues in Islam and Inter-faith understanding will also be a feature at the Centre through talks and activities. The Centre is scheduled to be opened to all in October 2006.",
-      "features": [
-        "Zakat Collection Centre",
-        "Barrier-free features",
-        "aLIVE Islamic Learning",
-        "Adult Islamic Learning"
-      ],
       "coordinates": {
         "lat": 1.3535555514554,
         "lng": 103.851131068482
       },
       "logo_url": "mosque-directory/logos/an-nahdhah.png",
-      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/an-nahdhah/",
       "instagram_url": "https://www.instagram.com/annahdhah/",
       "nearest_mrt": [
         {
@@ -688,16 +670,37 @@
           ],
           "note": "6 min walk (400 m)"
         }
-      ]
+      ],
+      "slug": "an-nahdhah",
+      "name": "An-Nahdhah",
+      "address": "9A Bishan Street 14 Singapore 579786",
+      "postal_code": "579786",
+      "phone": "63543138",
+      "email": "info@annahdhah.org",
+      "website": "https://www.annahdhah.org/",
+      "description": "This mosque is the sixth one to be built under Phase III of the Mosque Building Fund programme to serve the needs of the Muslim community around the Bishan area. The mosque can accommodate about 4,000 people and was opened to the public on 6th January 2006. The mosque complex also houses MUIS's Harmony Centre where visitors could learn of the Muslim Community and Islam as practiced in multi-cultural Singapore. Being the first of its kind in a Singapore mosque, the 2-storey Harmony Centre showcases exhibits, artifacts and information on Islamic civilisation and lifestyle. Contemporary issues in Islam and Inter-faith understanding will also be a feature at the Centre through talks and activities. The Centre is scheduled to be opened to all in October 2006.",
+      "features": [
+        "Zakat Collection Centre",
+        "Barrier-free features",
+        "aLIVE Islamic Learning",
+        "Adult Islamic Learning"
+      ],
+      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/an-nahdhah/"
     },
     {
+      "district": "North",
+      "coordinates": {
+        "lat": 1.44072763040994,
+        "lng": 103.771877540825
+      },
+      "logo_url": "mosque-directory/logos/an-nur.png",
+      "instagram_url": "https://www.instagram.com/masjidannursg/",
       "slug": "an-nur",
       "name": "An-Nur",
       "address": "6 Admiralty Road Singapore 739983",
       "postal_code": "739983",
-      "district": "North",
       "phone": "63631383",
-      "email": "annur@annur.mosque.org.sg",
+      "email": "info@annur.sg",
       "website": "http://www.annurmosque.sg/",
       "description": "Located in the North part of the island, An-Nur is more than just a landmark in Woodlands. The masjid has created a name for its outreach programme and grassroots activities through its Qaryah (outreach) initiatives. It is also one of the masjids, which provide strong support for the kidney donation campaign. Built in 1980 under the Mosque Building fund, An-Nur can accommodate up to 2800 worshippers. There are madrasah and kindergarten classes offered at the masjid to children of the neighbouring estate",
       "features": [
@@ -707,13 +710,7 @@
         "Adult Islamic Learning",
         "Social Development Mosque (for MUIS Social Assistance)"
       ],
-      "coordinates": {
-        "lat": 1.44072763040994,
-        "lng": 103.771877540825
-      },
-      "logo_url": "mosque-directory/logos/an-nur.png",
-      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/an-nur/",
-      "instagram_url": "https://www.instagram.com/masjidannursg/"
+      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/an-nur/"
     },
     {
       "district": "West",
@@ -761,7 +758,7 @@
       "address": "1 Admiralty Lane Singapore 757620",
       "postal_code": "757620",
       "phone": "67563008",
-      "email": "assyafaah@assyafaah.mosque.org.sg",
+      "email": "info@assyafaah.mosque.sg",
       "website": null,
       "description": "This mosque is the fifth one to be built under Phase III of the Mosque Building Fund programme to serve the needs of the Muslim community in the Northern part of Singapore. It also acts as a replacement due to the closure of two old mosques in the Sembawang area - Jumah Sembawang Mosque and Naval Base Mosque. The mosque which can accommodate about 4,000 people at one time was opened to the public on 9th April 2004.",
       "features": [
@@ -837,10 +834,7 @@
     },
     {
       "district": "South",
-      "coordinates": {
-        "lat": 1.2993605331112,
-        "lng": 103.850376020549
-      },
+      "coordinates": null,
       "logo_url": "mosque-directory/logos/bencoolen.png",
       "instagram_url": "https://www.instagram.com/masjid.bencoolen/",
       "nearest_mrt": [
@@ -854,54 +848,40 @@
       ],
       "slug": "bencoolen",
       "name": "Bencoolen",
-      "address": "51 Bencoolen St, Singapore 189630",
+      "address": "51 Bencoolen Street Singapore 189630",
       "postal_code": "189630",
       "phone": "63333016",
-      "email": "masjid@bencoolen.mosque.org.sg",
+      "email": "info@masjidbencoolen.sg",
       "website": null,
       "description": "This masjid was originally built in 1845. In 2001, the mosque's site was redeveloped as part of a mixed development comprising of a commercial block and a 12-storey residential complex. The redeveloped masjid, which is part of the complex, was opened to the public in May 2004. It can accommodate about 1,100 worshippers.",
       "features": [],
       "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/bencoolen/"
     },
     {
-      "slug": "burhani",
-      "name": "Burhani",
-      "address": "39 Hill Street Singapore 179364",
-      "postal_code": "179364",
       "district": "South",
-      "phone": "63343712",
-      "email": null,
-      "website": null,
-      "description": "Note: No congregational prayers will be held at the mosque for the time being.",
-      "features": [],
       "coordinates": {
         "lat": 1.29336898472785,
         "lng": 103.850499073629
       },
       "logo_url": null,
+      "slug": "burhani",
+      "name": "Burhani",
+      "address": "39 Hill Street Singapore 179364",
+      "postal_code": "179364",
+      "phone": "63343712",
+      "email": "anjumanofficesg@gmail.com",
+      "website": null,
+      "description": "Note: No congregational prayers will be held at the mosque for the time being.",
+      "features": [],
       "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/burhani/"
     },
     {
-      "slug": "darul-aman",
-      "name": "Darul Aman",
-      "address": "1 Jalan Eunos Singapore 419493",
-      "postal_code": "419493",
       "district": "East",
-      "phone": "67445544",
-      "email": "info@darulaman.mosque.org.sg",
-      "website": "https://www.darulaman.sg/",
-      "description": "A squarish minaret in this Mosque Building Fund masjid combines Malay architecture and Islamic art. Nominated for the prestigious Aga Khan Award in 1989 as an excellent example of tropical architecture, the masjid features the early pitched-roof structure commonly found in the Malay archipelago. Built in 1986, the masjid located in the East can accommodate up to 3,500 people. Besides madrasah classes, it is also popular venue for haj courses organized by travel agents. The masjid has since undergone a major addition and alteration project which was completed in 2005.",
-      "features": [
-        "Zakat Collection Centre",
-        "aLIVE Islamic Learning",
-        "Social Development Mosque (for MUIS Social Assistance)"
-      ],
       "coordinates": {
         "lat": 1.31796445871933,
         "lng": 103.904561547103
       },
       "logo_url": "mosque-directory/logos/darul-aman.png",
-      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/darul-aman/",
       "instagram_url": "https://www.instagram.com/masjiddarulaman.sg/",
       "nearest_mrt": [
         {
@@ -911,30 +891,29 @@
           ],
           "note": "6 min walk (400 m)"
         }
-      ]
-    },
-    {
-      "slug": "darul-ghufran",
-      "name": "Darul Ghufran",
-      "address": "503 Tampines Avenue 5 Singapore 529651",
-      "postal_code": "529651",
-      "district": "East",
-      "phone": "67865545",
-      "email": "helpdesk@ghufran.mosque.org.sg",
-      "website": "http://darulghufran.org",
-      "description": "Masjid Darul Ghufran, which opened in 1990,  underwent reconstruction and major upgrading works which began in 2016. The mosque reopened in 2019 with new features and facilities. Three more floors were added to the existing structure -  a basement carpark, a fourth storey and a roof terrace. The mosque sited next to Our Tampines Hub, can accommodate up to 5,500 worshippers, making the mosque the biggest in Singapore.",
+      ],
+      "slug": "darul-aman",
+      "name": "Darul Aman",
+      "address": "1 Jalan Eunos Singapore 419493",
+      "postal_code": "419493",
+      "phone": "67445544",
+      "email": "info@darulaman.mosque.sg",
+      "website": null,
+      "description": "A squarish minaret in this Mosque Building Fund masjid combines Malay architecture and Islamic art. Nominated for the prestigious Aga Khan Award in 1989 as an excellent example of tropical architecture, the masjid features the early pitched-roof structure commonly found in the Malay archipelago. Built in 1986, the masjid located in the East can accommodate up to 3,500 people. Besides madrasah classes, it is also popular venue for haj courses organized by travel agents. The masjid has since undergone a major addition and alteration project which was completed in 2005.",
       "features": [
         "Zakat Collection Centre",
         "aLIVE Islamic Learning",
-        "Adult Islamic Learning",
         "Social Development Mosque (for MUIS Social Assistance)"
       ],
+      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/darul-aman/"
+    },
+    {
+      "district": "East",
       "coordinates": {
         "lat": 1.35528065111508,
         "lng": 103.93993380532
       },
       "logo_url": "mosque-directory/logos/darul-ghufran.png",
-      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/darul-ghufran/",
       "instagram_url": "https://www.instagram.com/darulghufran/",
       "nearest_mrt": [
         {
@@ -945,7 +924,22 @@
           ],
           "note": "6 min walk (450 m)"
         }
-      ]
+      ],
+      "slug": "darul-ghufran",
+      "name": "Darul Ghufran",
+      "address": "503 Tampines Avenue 5 Singapore 529651",
+      "postal_code": "529651",
+      "phone": "67865545",
+      "email": "helpdesk@darulghufran.org",
+      "website": "http://darulghufran.org",
+      "description": "Masjid Darul Ghufran, which opened in 1990,  underwent reconstruction and major upgrading works which began in 2016. The mosque reopened in 2019 with new features and facilities. Three more floors were added to the existing structure -  a basement carpark, a fourth storey and a roof terrace. The mosque sited next to Our Tampines Hub, can accommodate up to 5,500 worshippers, making the mosque the biggest in Singapore.",
+      "features": [
+        "Zakat Collection Centre",
+        "aLIVE Islamic Learning",
+        "Adult Islamic Learning",
+        "Social Development Mosque (for MUIS Social Assistance)"
+      ],
+      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/darul-ghufran/"
     },
     {
       "district": "North",
@@ -1021,13 +1015,19 @@
       "instagram_url": "https://www.instagram.com/ennaeem.sg/"
     },
     {
+      "district": "East",
+      "coordinates": {
+        "lat": 1.31240484656975,
+        "lng": 103.876888600758
+      },
+      "logo_url": null,
+      "instagram_url": "https://www.instagram.com/hajimohdsallehmosque/",
       "slug": "haji-mohd-salleh--g",
-      "name": "Haji Mohd Salleh (G)",
+      "name": "Haji Mohd Salleh (Geylang Road)",
       "address": "245 Geylang Road Singapore 389304",
       "postal_code": "389304",
-      "district": "East",
       "phone": "68460857",
-      "email": "enquiry@mhms.org.sg",
+      "email": "enquiry@mohdsallehg.mosque.sg",
       "website": null,
       "description": "A historic milestone was achieved in November 1999 when its new four-storey building was officially opened after more than a year of extensive rebuilding. The original structure which dated back in 1896 was built on land donated by an individual. The masjid with its simple and modern architecture can accommodate up to 1,500 congregants.",
       "features": [
@@ -1036,33 +1036,15 @@
         "aLIVE Islamic Learning",
         "Social Development Mosque (for MUIS Social Assistance)"
       ],
-      "coordinates": {
-        "lat": 1.31240484656975,
-        "lng": 103.876888600758
-      },
-      "logo_url": null,
-      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/haji-mohd-salleh--g/",
-      "instagram_url": "https://www.instagram.com/hajimohdsallehmosque/"
+      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/haji-mohd-salleh--g/"
     },
     {
-      "slug": "haji-muhammad-salleh--p",
-      "name": "Haji Muhammad Salleh (P)",
-      "address": "37 Palmer Road Singapore 079424",
-      "postal_code": "079424",
       "district": "South",
-      "phone": "62209257",
-      "email": "admin@hjmuhdsalleh.org.sg",
-      "website": null,
-      "description": "Sited at the far end of Shenton Road, the masjid in its tranquil serenity is a sharp contrast to the hustle and bustle of the busy Central Business District. With a total capacity of 500, this old generation masjid, which was built in 1903, underwent several renovation and repair works. Because it is located away from residential areas, activities are confined during office hours and constitute mainly the obligatory prayers.",
-      "features": [
-        "Zakat Collection Centre"
-      ],
       "coordinates": {
         "lat": 1.27276613799328,
         "lng": 103.847318961538
       },
       "logo_url": "mosque-directory/logos/haji-muhammad-salleh--p.png",
-      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/haji-muhammad-salleh--p/",
       "instagram_url": "https://www.instagram.com/mhms.maqamhabibnoh/",
       "nearest_mrt": [
         {
@@ -1072,26 +1054,38 @@
           ],
           "note": "11 min walk (800 m)"
         }
-      ]
+      ],
+      "slug": "haji-muhammad-salleh--p",
+      "name": "Haji Muhammad Salleh (Palmer Road)",
+      "address": "37 Palmer Road Singapore 079424",
+      "postal_code": "079424",
+      "phone": "62209257",
+      "email": "admin@hjmuhdsalleh.org.sg",
+      "website": null,
+      "description": "Sited at the far end of Shenton Road, the masjid in its tranquil serenity is a sharp contrast to the hustle and bustle of the busy Central Business District. With a total capacity of 500, this old generation masjid, which was built in 1903, underwent several renovation and repair works. Because it is located away from residential areas, activities are confined during office hours and constitute mainly the obligatory prayers.",
+      "features": [
+        "Zakat Collection Centre"
+      ],
+      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/haji-muhammad-salleh--p/"
     },
     {
-      "slug": "haji-yusoff",
-      "name": "Haji Yusoff",
-      "address": "2 Hillside Drive Singapore 548920",
-      "postal_code": "548920",
       "district": "North",
-      "phone": "62845459",
-      "email": "info@hjyusoff.mosque.org.sg",
-      "website": null,
-      "description": "This redeveloped masjid located in the Northeast part of the island was first built in 1921. It underwent redevelopment in 1995 and can now accommodate up to 400 people. Some of its activities include madrasah classes and religious lectures for adults.",
-      "features": [],
       "coordinates": {
         "lat": 1.35580654058068,
         "lng": 103.879714474791
       },
       "logo_url": "mosque-directory/logos/haji-yusoff.png",
-      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/haji-yusoff/",
-      "instagram_url": "https://www.instagram.com/masjidhajiyusoff/"
+      "instagram_url": "https://www.instagram.com/masjidhajiyusoff/",
+      "slug": "haji-yusoff",
+      "name": "Haji Yusoff",
+      "address": "2 Hillside Drive Singapore 548920",
+      "postal_code": "548920",
+      "phone": "62845459",
+      "email": "info@hjyusoff.mosque.sg",
+      "website": null,
+      "description": "This redeveloped masjid located in the Northeast part of the island was first built in 1921. It underwent redevelopment in 1995 and can now accommodate up to 400 people. Some of its activities include madrasah classes and religious lectures for adults.",
+      "features": [],
+      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/haji-yusoff/"
     },
     {
       "slug": "hajjah-fatimah",
@@ -1113,13 +1107,19 @@
       "instagram_url": "https://www.instagram.com/masjidhajjahfatimah/"
     },
     {
+      "district": "North",
+      "coordinates": {
+        "lat": 1.32611624278724,
+        "lng": 103.854827462535
+      },
+      "logo_url": "mosque-directory/logos/hajjah-rahimabi-kebun-limau.png",
+      "instagram_url": "https://www.instagram.com/masjidrahimabi/",
       "slug": "hajjah-rahimabi-kebun-limau",
-      "name": "Hajjah Rahimabi",
+      "name": "Hajjah Rahimabi Kebun Limau",
       "address": "76 Kim Keat Road Singapore 328835",
       "postal_code": "328835",
-      "district": "North",
       "phone": "62558262",
-      "email": "hjrahimabi@hjrahimabi.mosque.org.sg",
+      "email": "info@hjrahimabi.mosque.sg",
       "website": null,
       "description": "Built from donation by Hajjah Rahima Bee Ahmad Angullia, this masjid was redeveloped from an existing masjid, which had been around since 1960. the redeveloped masjid, which was completed in 1984, was renamed after the donor. Located in the Central part of the island, it is one of the several mosques which have pulpits decorated with woodcarvings. With a capacity of about 500 worshippers, it organizes Iqra’ and Muqaddam (Quran reading) courses.",
       "features": [
@@ -1128,13 +1128,7 @@
         "aLIVE Islamic Learning",
         "Social Development Mosque (for MUIS Social Assistance)"
       ],
-      "coordinates": {
-        "lat": 1.32611624278724,
-        "lng": 103.854827462535
-      },
-      "logo_url": "mosque-directory/logos/hajjah-rahimabi-kebun-limau.png",
-      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/hajjah-rahimabi-kebun-limau/",
-      "instagram_url": "https://www.instagram.com/masjidrahimabi/"
+      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/hajjah-rahimabi-kebun-limau/"
     },
     {
       "slug": "hang-jebat",
@@ -1158,13 +1152,16 @@
       "instagram_url": "https://www.instagram.com/masjidhangjebat/"
     },
     {
+      "district": "West",
+      "coordinates": null,
+      "logo_url": "mosque-directory/logos/hasanah.png",
+      "instagram_url": "https://www.instagram.com/hasanahmosquesg/",
       "slug": "hasanah",
       "name": "Hasanah",
-      "address": "492 Teban Gardens Singapore 608878",
+      "address": "492 Teban Gardens Road Singapore 608878",
       "postal_code": "608878",
-      "district": "West",
       "phone": "65617990",
-      "email": "info@hasanah.mosque.org.sg",
+      "email": "info@hasanah.mosque.sg",
       "website": "https://www.hasanahmosque.sg",
       "description": "First built in 1971, this masjid was redeveloped in 1993 into a four-storey building complete with elevator. Its two levels of prayer hall can accommodate up to 2500 worshippers. Located in the West, it has Internet Corner, which for a nominal annual subscription of $5, members can surf the net for $2 an hour. A newly set up Youth Wing organizes recreational activities such as camping and soccer games for the young. Muslims can benefit from its imam and muezzin courses organized on an ad-hoc basis.",
       "features": [
@@ -1172,13 +1169,7 @@
         "Barrier-free features",
         "aLIVE Islamic Learning"
       ],
-      "coordinates": {
-        "lat": 1.32166368636589,
-        "lng": 103.738170825514
-      },
-      "logo_url": "mosque-directory/logos/hasanah.png",
-      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/hasanah/",
-      "instagram_url": "https://www.instagram.com/hasanahmosquesg/"
+      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/hasanah/"
     },
     {
       "slug": "hussain-sulaiman",
@@ -1200,22 +1191,9 @@
       "instagram_url": "https://www.instagram.com/masjidhussainsulaiman/"
     },
     {
-      "slug": "jamae-chulia",
-      "name": "Jamae Chulia",
-      "address": "218 South Bridge Road S’pore 058767",
-      "postal_code": "058767",
       "district": "South",
-      "phone": "62214165",
-      "email": "masjidjamae@singnet.com.sg",
-      "website": "http://www.masjidjamaechulia.sg/",
-      "description": "The masjid was a contribution by the Chulian community. Built in 1826, it has gone through several places of renovation and expansion. The building bears the imprint of South Indian architecture in its narrow frontages, which are defined by minaret-style towers. Located in the Central part of the island, it serves office workers and has a capacity of 1500 people. It is one of the few masjids in Singapore, which organizes religious classes in Tamil.",
-      "features": [],
-      "coordinates": {
-        "lat": 1.28315450666817,
-        "lng": 103.845439436764
-      },
+      "coordinates": null,
       "logo_url": "mosque-directory/logos/jamae-chulia.png",
-      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/jamae-chulia/",
       "nearest_mrt": [
         {
           "station": "Maxwell",
@@ -1224,33 +1202,40 @@
           ],
           "note": "4 min walk (350 m)"
         }
-      ]
+      ],
+      "slug": "jamae-chulia",
+      "name": "Jamae Chulia",
+      "address": "218 South Bridge Road Singapore 058767",
+      "postal_code": "058767",
+      "phone": "62214165",
+      "email": "masjidjamae@singnet.com.sg",
+      "website": "http://www.masjidjamaechulia.sg/",
+      "description": "The masjid was a contribution by the Chulian community. Built in 1826, it has gone through several places of renovation and expansion. The building bears the imprint of South Indian architecture in its narrow frontages, which are defined by minaret-style towers. Located in the Central part of the island, it serves office workers and has a capacity of 1500 people. It is one of the few masjids in Singapore, which organizes religious classes in Tamil.",
+      "features": [],
+      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/jamae-chulia/"
     },
     {
-      "slug": "jamek-queenstown",
-      "name": "Jamek Queenstown",
-      "address": "946 Margaret Drive Singapore 149309",
-      "postal_code": "149309",
       "district": "South",
-      "phone": "69280442",
-      "email": "queenstownmasjidjamek@gmail.com",
-      "website": "https://masjidjamekqueenstown.mimbar.sg/",
-      "description": "Much of what was built in 1965 is retained today in this 35-year-old masjid. Located in the Central part of the island, this old generation masjid built in 1965 serves office workers around the area and has a capacity of 400 worshippers. Activities are confined to weekend madrasah classes as well as religious lectures on Thursday, Friday and Saturday.",
-      "features": [],
       "coordinates": {
         "lat": 1.29301137234296,
         "lng": 103.815428353466
       },
       "logo_url": "mosque-directory/logos/jamek-queenstown.png",
-      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/jamek-queenstown/",
-      "instagram_url": "https://www.instagram.com/masjidjamekqueenstown/"
+      "instagram_url": "https://www.instagram.com/masjidjamekqueenstown/",
+      "slug": "jamek-queenstown",
+      "name": "Jamek Queenstown",
+      "address": "946 Margaret Drive Singapore 149309",
+      "postal_code": "149309",
+      "phone": "69280442",
+      "email": "info1@mjq.mosque.sg",
+      "website": "https://masjidjamekqueenstown.mimbar.sg/",
+      "description": "Much of what was built in 1965 is retained today in this 35-year-old masjid. Located in the Central part of the island, this old generation masjid built in 1965 serves office workers around the area and has a capacity of 400 worshippers. Activities are confined to weekend madrasah classes as well as religious lectures on Thursday, Friday and Saturday.",
+      "features": [],
+      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/jamek-queenstown/"
     },
     {
       "district": "South",
-      "coordinates": {
-        "lat": 1.28832868873592,
-        "lng": 103.820155323568
-      },
+      "coordinates": null,
       "logo_url": "mosque-directory/logos/jamiyah-ar-rabitah.png",
       "instagram_url": "https://www.instagram.com/jamiyaharrabitahmosque/",
       "nearest_mrt": [
@@ -1264,7 +1249,7 @@
       ],
       "slug": "jamiyah-ar-rabitah",
       "name": "Jamiyah Ar-Rabitah",
-      "address": "601 Tiong Bahru Rd, Singapore 158787",
+      "address": "601 Tiong Bahru Road Singapore 158787",
       "postal_code": "158787",
       "phone": "62733848",
       "email": "official@arrabitah.mosque.sg",
@@ -1280,25 +1265,25 @@
       "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/jamiyah-ar-rabitah/"
     },
     {
-      "slug": "kampong-delta",
-      "name": "Kampong Delta",
-      "address": "10 Delta Avenue Singapore 169831",
-      "postal_code": "169831",
       "district": "South",
-      "phone": "62721750",
-      "email": null,
-      "website": null,
-      "description": "Tucked away among Housing Board skyscraper flats, this redeveloped masjid was built on the old site of surau Delta which was first built in 1960. The new two-storey building was completed in 1995 increasing its capacity to 500 people. Its main activities are confined to daily and Friday prayers as well as celebrations of Maulid and other religious occasions.",
-      "features": [
-        "Zakat Collection Centre"
-      ],
       "coordinates": {
         "lat": 1.29164028211495,
         "lng": 103.828371406698
       },
       "logo_url": "mosque-directory/logos/kampong-delta.png",
-      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/kampong-delta/",
-      "instagram_url": "https://www.instagram.com/masjidkgdelta/"
+      "instagram_url": "https://www.instagram.com/masjidkgdelta/",
+      "slug": "kampong-delta",
+      "name": "Kampong Delta",
+      "address": "10 Delta Avenue Singapore 169831",
+      "postal_code": "169831",
+      "phone": "62721750",
+      "email": "info@kgdelta.mosque.sg",
+      "website": null,
+      "description": "Tucked away among Housing Board skyscraper flats, this redeveloped masjid was built on the old site of surau Delta which was first built in 1960. The new two-storey building was completed in 1995 increasing its capacity to 500 people. Its main activities are confined to daily and Friday prayers as well as celebrations of Maulid and other religious occasions.",
+      "features": [
+        "Zakat Collection Centre"
+      ],
+      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/kampong-delta/"
     },
     {
       "district": "East",
@@ -1334,28 +1319,12 @@
       "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/kampung-siglap/"
     },
     {
-      "slug": "kassim",
-      "name": "Kassim",
-      "address": "450 Changi Road Singapore 419877",
-      "postal_code": "419877",
       "district": "East",
-      "phone": "64409434",
-      "email": "kassim@kassim.mosque.org.sg",
-      "website": null,
-      "description": "Combining both modern and Islamic architecture, this spanking new masjid was rebuilt to replace an old one built way back in 1924. Completed in 1999, the four-storey masjid located in the East can accommodate up to 2000 people. It is linked to Wisma Indah, a Wakaf complex which houses the masjid’s office, commercial offices. Besides organizing regular religious courses for adults, the masjid also provides Internet facilities for visitors.",
-      "features": [
-        "Zakat Collection Centre",
-        "Barrier-free features",
-        "aLIVE Islamic Learning",
-        "Adult Islamic Learning",
-        "Social Development Mosque (for MUIS Social Assistance)"
-      ],
       "coordinates": {
         "lat": 1.31871782868661,
         "lng": 103.91224664974
       },
       "logo_url": "mosque-directory/logos/kassim.png",
-      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/kassim/",
       "instagram_url": "https://www.instagram.com/masjidkassim/",
       "nearest_mrt": [
         {
@@ -1365,7 +1334,23 @@
           ],
           "note": "4 min walk (270 m)"
         }
-      ]
+      ],
+      "slug": "kassim",
+      "name": "Kassim",
+      "address": "450 Changi Road Singapore 419877",
+      "postal_code": "419877",
+      "phone": "64409434",
+      "email": "masjid@kassim.mosque.sg",
+      "website": null,
+      "description": "Combining both modern and Islamic architecture, this spanking new masjid was rebuilt to replace an old one built way back in 1924. Completed in 1999, the four-storey masjid located in the East can accommodate up to 2000 people. It is linked to Wisma Indah, a Wakaf complex which houses the masjid’s office, commercial offices. Besides organizing regular religious courses for adults, the masjid also provides Internet facilities for visitors.",
+      "features": [
+        "Zakat Collection Centre",
+        "Barrier-free features",
+        "aLIVE Islamic Learning",
+        "Adult Islamic Learning",
+        "Social Development Mosque (for MUIS Social Assistance)"
+      ],
+      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/kassim/"
     },
     {
       "slug": "khadijah",
@@ -1410,28 +1395,12 @@
       "instagram_url": "https://www.instagram.com/masjidkhalidsg/"
     },
     {
-      "slug": "maarof",
-      "name": "Maarof",
-      "address": "20 Jurong West Street 26 Singapore 648125",
-      "postal_code": "648125",
       "district": "West",
-      "phone": "65155033",
-      "email": "info1@maarof.mosque.sg",
-      "website": "https://masjidmaarof.sg/",
-      "description": "Maarof Mosque is Singapore’s 25th satellite mosque to be funded by the Mosque Building and Mendaki Fund (MBMF). At full capacity, Masjid Maarof can accommodate approximately 4,500 worshippers.",
-      "features": [
-        "Zakat Collection Centre",
-        "Barrier-free features",
-        "aLIVE Islamic Learning",
-        "Adult Islamic Learning",
-        "Social Development Mosque (for MUIS Social Assistance)"
-      ],
       "coordinates": {
         "lat": 1.34851765818894,
         "lng": 103.704984361237
       },
       "logo_url": "mosque-directory/logos/maarof.png",
-      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/maarof/",
       "instagram_url": "https://www.instagram.com/masjidmaarof/",
       "nearest_mrt": [
         {
@@ -1441,7 +1410,23 @@
           ],
           "note": "32 min walk (2.3 km)"
         }
-      ]
+      ],
+      "slug": "maarof",
+      "name": "Maarof",
+      "address": "20 Jurong West Street 26 Singapore 648125",
+      "postal_code": "648125",
+      "phone": "65155033",
+      "email": "info@maarof.mosque.sg",
+      "website": "https://masjidmaarof.sg/",
+      "description": "Maarof Mosque is Singapore’s 25th satellite mosque to be funded by the Mosque Building and Mendaki Fund (MBMF). At full capacity, Masjid Maarof can accommodate approximately 4,500 worshippers.",
+      "features": [
+        "Zakat Collection Centre",
+        "Barrier-free features",
+        "aLIVE Islamic Learning",
+        "Adult Islamic Learning",
+        "Social Development Mosque (for MUIS Social Assistance)"
+      ],
+      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/maarof/"
     },
     {
       "district": "South",
@@ -1472,22 +1457,9 @@
       "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/malabar/"
     },
     {
-      "slug": "moulana-mohd-ali",
-      "name": "Moulana Mohd Ali",
-      "address": "80 Raffles Place #B1-01, UOB Plaza Singapore 048624",
-      "postal_code": "048624",
       "district": "South",
-      "phone": "65365238",
-      "email": "masjidmoulana@singnet.com.sg",
-      "website": null,
-      "description": "Sited at the basement of an office building right smack in the Central Business District, this mosque is a picture of contrast to the hustle and bustle above. Completed in 1994, it serves the needs of office workers along Shenton Road area. With a capacity of 800 people, the usually peaceful abode of tranquility is transformed into a sea of worshippers clad in long-sleeved shirts and business ties during Friday prayers. Activities are confined to daily and Friday prayers and religious lectures on an ad-hoc basis.",
-      "features": [],
-      "coordinates": {
-        "lat": 1.28547360879559,
-        "lng": 103.850332786212
-      },
+      "coordinates": null,
       "logo_url": "mosque-directory/logos/moulana-mohd-ali.png",
-      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/moulana-mohd-ali/",
       "nearest_mrt": [
         {
           "station": "Raffles Place",
@@ -1497,7 +1469,17 @@
           ],
           "note": "6 min walk (450 m)"
         }
-      ]
+      ],
+      "slug": "moulana-mohd-ali",
+      "name": "Moulana Mohd Ali",
+      "address": "80 Raffles Place #B1-01 UOB Plaza Singapore 048624",
+      "postal_code": "048624",
+      "phone": "65365238",
+      "email": "info@masjidmoulana.sg",
+      "website": null,
+      "description": "Sited at the basement of an office building right smack in the Central Business District, this mosque is a picture of contrast to the hustle and bustle above. Completed in 1994, it serves the needs of office workers along Shenton Road area. With a capacity of 800 people, the usually peaceful abode of tranquility is transformed into a sea of worshippers clad in long-sleeved shirts and business ties during Friday prayers. Activities are confined to daily and Friday prayers and religious lectures on an ad-hoc basis.",
+      "features": [],
+      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/moulana-mohd-ali/"
     },
     {
       "slug": "muhajirin",
@@ -1523,27 +1505,12 @@
       "instagram_url": "https://www.instagram.com/muhajirinsg/"
     },
     {
-      "slug": "mujahidin",
-      "name": "Mujahidin",
-      "address": "590 Stirling Road Singapore 148952",
-      "postal_code": "148952",
       "district": "South",
-      "phone": "64737400",
-      "email": "info@mujahidin.mosque.org.sg",
-      "website": "https://mujahidinmosque.sg/",
-      "description": "This is the second satellite masjid built under the Mosque Building Fund. Completed in October 1977, it is conspicuous by its cream-coloured walls and circular glass panelled prayer hall. Instead of a dome, it has a cuboid-shaped top with semi-oval openings on all four sides. The masjid in the Central part of the island which can fill up to 3,500 people offers madrasah and kindergarten classes as well as other religious classes on a regular basis.",
-      "features": [
-        "Zakat Collection Centre",
-        "Barrier-free features",
-        "aLIVE Islamic Learning",
-        "Social Development Mosque (for MUIS Social Assistance)"
-      ],
       "coordinates": {
         "lat": 1.29813253959349,
         "lng": 103.800954468468
       },
       "logo_url": "mosque-directory/logos/mujahidin.png",
-      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/mujahidin/",
       "instagram_url": "https://www.instagram.com/mujahidinmosque/",
       "nearest_mrt": [
         {
@@ -1553,7 +1520,22 @@
           ],
           "note": "9 min walk (650 m)"
         }
-      ]
+      ],
+      "slug": "mujahidin",
+      "name": "Mujahidin",
+      "address": "590 Stirling Road Singapore 148952",
+      "postal_code": "148952",
+      "phone": "64737400",
+      "email": "info@mujahidin.mosque.sg",
+      "website": "https://mujahidinmosque.sg/",
+      "description": "This is the second satellite masjid built under the Mosque Building Fund. Completed in October 1977, it is conspicuous by its cream-coloured walls and circular glass panelled prayer hall. Instead of a dome, it has a cuboid-shaped top with semi-oval openings on all four sides. The masjid in the Central part of the island which can fill up to 3,500 people offers madrasah and kindergarten classes as well as other religious classes on a regular basis.",
+      "features": [
+        "Zakat Collection Centre",
+        "Barrier-free features",
+        "aLIVE Islamic Learning",
+        "Social Development Mosque (for MUIS Social Assistance)"
+      ],
+      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/mujahidin/"
     },
     {
       "slug": "mydin",
@@ -1577,25 +1559,12 @@
       "instagram_url": "https://www.instagram.com/masjidmydin/"
     },
     {
-      "slug": "omar-kampong-melaka",
-      "name": "Omar Kg Melaka",
-      "address": "10 Keng Cheow Street Singapore 059607",
-      "postal_code": "059607",
       "district": "South",
-      "phone": "65326764",
-      "email": "masjidomar@kgmelaka.mosque.org.sg",
-      "website": null,
-      "description": "The oldest masjid in Singapore, it has humble beginnings as a wooden surau way back in 1820. Monetary contributions from wealthy merchant Syed Abdullah bin Omar Aljunied made possible its rebuilding in 1855. The old generation masjid located in the Central, underwent yet another major rebuilding project several years ago in which a tall minaret with a small roof dome is added at the entrance of the mosque. With a capacity of 500 people, it is the focal point for office workers during daily and Friday prayers",
-      "features": [
-        "Zakat Collection Centre",
-        "Social Development Mosque (for MUIS Social Assistance)"
-      ],
       "coordinates": {
         "lat": 1.28781684606584,
         "lng": 103.844266388888
       },
       "logo_url": "mosque-directory/logos/omar-kampong-melaka.png",
-      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/omar-kampong-melaka/",
       "instagram_url": "https://www.instagram.com/omarkgmelaka/",
       "nearest_mrt": [
         {
@@ -1605,19 +1574,29 @@
           ],
           "note": "6 min walk (450 m)"
         }
-      ]
+      ],
+      "slug": "omar-kampong-melaka",
+      "name": "Omar Kampong Melaka",
+      "address": "10 Keng Cheow Street Singapore 059607",
+      "postal_code": "059607",
+      "phone": "65326764",
+      "email": "masjidomar@kgmelaka.mosque.sg",
+      "website": null,
+      "description": "The oldest masjid in Singapore, it has humble beginnings as a wooden surau way back in 1820. Monetary contributions from wealthy merchant Syed Abdullah bin Omar Aljunied made possible its rebuilding in 1855. The old generation masjid located in the Central, underwent yet another major rebuilding project several years ago in which a tall minaret with a small roof dome is added at the entrance of the mosque. With a capacity of 500 people, it is the focal point for office workers during daily and Friday prayers",
+      "features": [
+        "Zakat Collection Centre",
+        "Social Development Mosque (for MUIS Social Assistance)"
+      ],
+      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/omar-kampong-melaka/"
     },
     {
       "district": "North",
-      "coordinates": {
-        "lat": 1.33468787442313,
-        "lng": 103.831955902164
-      },
+      "coordinates": null,
       "logo_url": "mosque-directory/logos/omar-salmah.png",
       "instagram_url": "https://www.instagram.com/omarsalmahsg/",
       "slug": "omar-salmah",
       "name": "Omar Salmah",
-      "address": "411 Jalan Mashhor Singapore 299173",
+      "address": "411B Jalan Mashhor Singapore 299173",
       "postal_code": "299173",
       "phone": "62500120",
       "email": "info@omarsalmahmosque.com",
@@ -1627,63 +1606,60 @@
       "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/omar-salmah/"
     },
     {
+      "district": "North",
+      "coordinates": null,
+      "logo_url": "mosque-directory/logos/petempatan-melayu-sembawang.png",
+      "instagram_url": "https://www.instagram.com/masjidpetempatan/",
       "slug": "petempatan-melayu-sembawang",
       "name": "Petempatan Melayu Sembawang",
-      "address": "27-B Jalan Mempurong Singapore 759055",
+      "address": "27B Jalan Mempurong Singapore 759055",
       "postal_code": "759055",
-      "district": "North",
       "phone": "62577614",
-      "email": "petempatan@gmail.com",
+      "email": "admin@mpms.sg",
       "website": null,
       "description": "Surrounded by lush greeneries and a reasonably huge compound, there is an air of serenity at this old generation masjid built in 1970. Located in the North and away from busy streets, it offers weekend madrasah classes as well as religious classes on a weekly basis. It has a capacity of 300 people.",
       "features": [
         "Zakat Collection Centre"
       ],
-      "coordinates": {
-        "lat": 1.45909512625858,
-        "lng": 103.841747361438
-      },
-      "logo_url": "mosque-directory/logos/petempatan-melayu-sembawang.png",
-      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/petempatan-melayu-sembawang/",
-      "instagram_url": "https://www.instagram.com/masjidpetempatan/"
+      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/petempatan-melayu-sembawang/"
     },
     {
-      "slug": "pulau-bukom",
-      "name": "Pulau Bukom",
-      "address": "Pulau Bukom Privy Box 921095 Singapore 929292",
-      "postal_code": "929292",
       "district": "South",
-      "phone": "62634088",
-      "email": null,
-      "website": null,
-      "description": "Thanks to the effort of Shell Corporation, Muslims working at this small island located south of Singapore has a place to head to, to perform their daily and Friday prayers. This old-generation masjid in bricks has been around since 1960s.",
-      "features": [],
       "coordinates": {
         "lat": 1.225817922302,
         "lng": 103.768421302029
       },
       "logo_url": null,
-      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/pulau-bukom/",
-      "instagram_url": "https://www.instagram.com/masjidpulaubukom/"
+      "instagram_url": "https://www.instagram.com/masjidpulaubukom/",
+      "slug": "pulau-bukom",
+      "name": "Pulau Bukom",
+      "address": "Pulau Bukom Privy Box 921095 Singapore 929292",
+      "postal_code": "929292",
+      "phone": null,
+      "email": null,
+      "website": null,
+      "description": "Thanks to the effort of Shell Corporation, Muslims working at this small island located south of Singapore has a place to head to, to perform their daily and Friday prayers. This old-generation masjid in bricks has been around since 1960s.",
+      "features": [],
+      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/pulau-bukom/"
     },
     {
-      "slug": "pusara-aman",
-      "name": "Pusara Aman",
-      "address": "11 Lim Chu Kang Road Singapore 719452",
-      "postal_code": "719452",
       "district": "West",
-      "phone": "67929378",
-      "email": "info@pusaraman.mosque.org.sg",
-      "website": null,
-      "description": "Palm trees sway gently against the gentle breeze at the compound of this old generation masjid, tucked far away for residential neighbourhoods and busy streets. Built in 1972, this single storey masjid in the West part of the island serves worshippers who accompany burial procession. Its activities are confined to daily and Friday prayers and its hall accommodate up to 200 people.",
-      "features": [],
       "coordinates": {
         "lat": 1.3727932945804,
         "lng": 103.694316302339
       },
       "logo_url": "mosque-directory/logos/pusara-aman.png",
-      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/pusara-aman/",
-      "instagram_url": "https://www.instagram.com/pusaramanofficial/"
+      "instagram_url": "https://www.instagram.com/pusaramanofficial/",
+      "slug": "pusara-aman",
+      "name": "Pusara Aman",
+      "address": "11 Lim Chu Kang Road Singapore 719452",
+      "postal_code": "719452",
+      "phone": "67929378",
+      "email": "info@pusaraman.mosque.sg",
+      "website": null,
+      "description": "Palm trees sway gently against the gentle breeze at the compound of this old generation masjid, tucked far away for residential neighbourhoods and busy streets. Built in 1972, this single storey masjid in the West part of the island serves worshippers who accompany burial procession. Its activities are confined to daily and Friday prayers and its hall accommodate up to 200 people.",
+      "features": [],
+      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/pusara-aman/"
     },
     {
       "district": "East",
@@ -1707,7 +1683,7 @@
       "address": "1 Mattar Road Singapore 387725",
       "postal_code": "387725",
       "phone": "67492382",
-      "email": "info@sallimmattar.mosque.org.sg",
+      "email": "info@msm.mosque.sg",
       "website": null,
       "description": null,
       "features": [
@@ -1752,21 +1728,21 @@
       "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/sultan/"
     },
     {
-      "slug": "tasek-utara",
-      "name": "Tasek Utara",
-      "address": "46 Bristol Road Singapore 219852",
-      "postal_code": "219852",
       "district": "South",
-      "phone": "62938351",
-      "email": null,
-      "website": null,
-      "description": "In sharp contrast to a Saracenic style masjid or avant-garde looking religious structures, this old generation masjid is simple yet functional. Located at the junction of Bristol Road and Carlisle Road, this one-storey masjid can accommodate up to 120 people. Built in 1907 its main activities include daily and Friday prayers as well as occasional religious lectures.",
-      "features": [],
       "coordinates": {
         "lat": 1.31300789080779,
         "lng": 103.849141018794
       },
       "logo_url": null,
+      "slug": "tasek-utara",
+      "name": "Tasek Utara",
+      "address": "46 Bristol Road Singapore 219852",
+      "postal_code": "219852",
+      "phone": "62938351",
+      "email": "info@masjidtasekutara.mosque.sg",
+      "website": null,
+      "description": "In sharp contrast to a Saracenic style masjid or avant-garde looking religious structures, this old generation masjid is simple yet functional. Located at the junction of Bristol Road and Carlisle Road, this one-storey masjid can accommodate up to 120 people. Built in 1907 its main activities include daily and Friday prayers as well as occasional religious lectures.",
+      "features": [],
       "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/tasek-utara/"
     },
     {
@@ -1818,26 +1794,12 @@
       "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/wak-tanjong/"
     },
     {
-      "slug": "yusof-ishak",
-      "name": "Yusof Ishak",
-      "address": "10 Woodlands Drive 17 Singapore 737740",
-      "postal_code": "737740",
       "district": "North",
-      "phone": "68930093",
-      "email": "contact@yusofishak.mosque.sg",
-      "website": "http://masjidyusofishak.sg/",
-      "description": "Masjid Yusof Ishak is the 71st mosque in Singapore today, and the fourth mosque built under Phase 4 of the Mosque Building Programme. It is Singapore’s 26th mosque to be funded by the Mosque Building and Mendaki Fund (MBMF). Masjid Yusof Ishak is designed with a unique architecture blending traditional mosque characteristics with Nusantara heritage and elements, while also addressing functional requirements. Distinctive features of a tropical Nusantara house, such as eaves/overhangs, verandah, decorative fixed ventilation panels and beautifully crafted balustrades, are reinterpreted and expressed in a modern way befitting this new generation mosque.",
-      "features": [
-        "Barrier-free features",
-        "aLIVE Islamic Learning",
-        "Adult Islamic Learning"
-      ],
       "coordinates": {
         "lat": 1.42650825575037,
         "lng": 103.796181949046
       },
       "logo_url": "mosque-directory/logos/yusof-ishak.png",
-      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/yusof-ishak/",
       "instagram_url": "https://www.instagram.com/masjidyusofishak/",
       "nearest_mrt": [
         {
@@ -1847,7 +1809,21 @@
           ],
           "note": "6 min walk (450 m)"
         }
-      ]
+      ],
+      "slug": "yusof-ishak",
+      "name": "Yusof Ishak",
+      "address": "10 Woodlands Drive 17 Singapore 737740",
+      "postal_code": "737740",
+      "phone": "68930093",
+      "email": "contact@masjidyusofishak.sg",
+      "website": "http://masjidyusofishak.sg/",
+      "description": "Masjid Yusof Ishak is the 71st mosque in Singapore today, and the fourth mosque built under Phase 4 of the Mosque Building Programme. It is Singapore’s 26th mosque to be funded by the Mosque Building and Mendaki Fund (MBMF). Masjid Yusof Ishak is designed with a unique architecture blending traditional mosque characteristics with Nusantara heritage and elements, while also addressing functional requirements. Distinctive features of a tropical Nusantara house, such as eaves/overhangs, verandah, decorative fixed ventilation panels and beautifully crafted balustrades, are reinterpreted and expressed in a modern way befitting this new generation mosque.",
+      "features": [
+        "Barrier-free features",
+        "aLIVE Islamic Learning",
+        "Adult Islamic Learning"
+      ],
+      "muis_url": "https://www.muis.gov.sg/community/mosque/mosque-directory/yusof-ishak/"
     }
   ]
 }
