@@ -2,8 +2,8 @@
   "meta": {
     "source": "MUIS Halal Certified Establishments",
     "source_url": "https://halal.muis.gov.sg/halal/establishments",
-    "last_scraped": "2026-12-21",
-    "total_count": 4743
+    "last_scraped": "2026-12-28",
+    "total_count": 4745
   },
   "establishments": [
     {
@@ -12175,30 +12175,6 @@
       "logo_url": null
     },
     {
-      "id": "3b828e2b-d629-4f3b-a670-670a1f446735",
-      "certificate_number": "EEHK20220000727",
-      "name": "Chicken Rice (S52) @ Hawker OTH",
-      "address": "1 Tampines Walk #01-52 Our Tampines Hub 528523",
-      "postal_code": "528523",
-      "coordinates": {
-        "lat": 1.3532,
-        "lng": 103.9403
-      },
-      "scheme": {
-        "id": 100,
-        "name": "Eating Establishment"
-      },
-      "sub_scheme": {
-        "id": 103,
-        "name": "Hawker"
-      },
-      "type": {
-        "id": 0,
-        "name": "Default"
-      },
-      "logo_url": null
-    },
-    {
       "id": "98ee1f0a-51fe-43dd-b422-c358e1bdc5a0",
       "certificate_number": "EEHK20220000761",
       "name": "Pepper Lunch Express",
@@ -16434,6 +16410,30 @@
       "coordinates": {
         "lat": 1.3724,
         "lng": 103.9498
+      },
+      "scheme": {
+        "id": 100,
+        "name": "Eating Establishment"
+      },
+      "sub_scheme": {
+        "id": 103,
+        "name": "Hawker"
+      },
+      "type": {
+        "id": 0,
+        "name": "Default"
+      },
+      "logo_url": null
+    },
+    {
+      "id": "d7b5f38f-ab08-4f2e-a113-dce2f59b8bd4",
+      "certificate_number": "EEHK20240000548",
+      "name": "Hong Kong Street Live BBQ Seafood (MR6)@Kopitiam Lau Pa Sat",
+      "address": "18 RAFFLES QUAY TELOK AYER FESTIVAL MARKET, Stall 51 to 53 048582",
+      "postal_code": "048582",
+      "coordinates": {
+        "lat": 1.2806,
+        "lng": 103.8504
       },
       "scheme": {
         "id": 100,
@@ -30699,7 +30699,7 @@
     {
       "id": "f0ccad4e-f051-4ea3-93bd-9a64a0540e81",
       "certificate_number": "EEHK26100000080",
-      "name": "Ali's Fry & Grill",
+      "name": "MAKCIK'S KITCHEN - WOK FRIED SWEET & SOUR FISH RICE",
       "address": "505 CANBERRA LINK STALL 07, FU CHAN FOOD PARADISE #01-04 MONTREAL SPRING 750505",
       "postal_code": "750505",
       "coordinates": {
@@ -30715,8 +30715,8 @@
         "name": "Hawker"
       },
       "type": {
-        "id": 0,
-        "name": "Default"
+        "id": 1,
+        "name": "Virtual Brand"
       },
       "logo_url": null
     },
@@ -32517,6 +32517,30 @@
       "coordinates": {
         "lat": 1.3882,
         "lng": 103.7696
+      },
+      "scheme": {
+        "id": 100,
+        "name": "Eating Establishment"
+      },
+      "sub_scheme": {
+        "id": 103,
+        "name": "Hawker"
+      },
+      "type": {
+        "id": 0,
+        "name": "Default"
+      },
+      "logo_url": null
+    },
+    {
+      "id": "ad27eda0-2724-4574-92b5-b234959d8d90",
+      "certificate_number": "EEHK26120000014",
+      "name": "Chops & Sear",
+      "address": "126 CANBERRA STREET MR1, De Tian #01-01 EASTDELTA @ CANBERRA 750126",
+      "postal_code": "750126",
+      "coordinates": {
+        "lat": 1.446,
+        "lng": 103.8344
       },
       "scheme": {
         "id": 100,
@@ -63271,27 +63295,6 @@
       "logo_url": null
     },
     {
-      "id": "4d57bbd4-9bf2-4ab8-9791-05213305f92b",
-      "certificate_number": "EERT20240000030",
-      "name": "THE COFFEE BEAN & TEA LEAF",
-      "address": "963C UPPER CHANGI ROAD NORTH #01-08 506790",
-      "postal_code": "506790",
-      "coordinates": null,
-      "scheme": {
-        "id": 100,
-        "name": "Eating Establishment"
-      },
-      "sub_scheme": {
-        "id": 106,
-        "name": "Restaurant"
-      },
-      "type": {
-        "id": 0,
-        "name": "Default"
-      },
-      "logo_url": "https://halal.muis.gov.sg/api/halal/icon/66f2cb1e-722d-4f55-96e8-8afe7874907c"
-    },
-    {
       "id": "fc7a97bd-0df5-4190-85b8-ee7c7c2ef09d",
       "certificate_number": "EERT20240000042",
       "name": "AYAM PENYET PRESIDENT",
@@ -71679,30 +71682,6 @@
       "coordinates": {
         "lat": 1.3062,
         "lng": 103.8533
-      },
-      "scheme": {
-        "id": 100,
-        "name": "Eating Establishment"
-      },
-      "sub_scheme": {
-        "id": 106,
-        "name": "Restaurant"
-      },
-      "type": {
-        "id": 0,
-        "name": "Default"
-      },
-      "logo_url": null
-    },
-    {
-      "id": "7253e58b-8a56-49a4-ac1a-7ab6232d8b2b",
-      "certificate_number": "EERT20250000550",
-      "name": "CRAVE",
-      "address": "5 CHANGI BUSINESS PARK CENTRAL 1 #B1-04 CHANGI CITY POINT 486038",
-      "postal_code": "486038",
-      "coordinates": {
-        "lat": 1.3341,
-        "lng": 103.9629
       },
       "scheme": {
         "id": 100,
@@ -82696,6 +82675,30 @@
       "logo_url": null
     },
     {
+      "id": "a50355ad-d693-4f58-b2b6-905f11bb99dd",
+      "certificate_number": "EERT26110000073",
+      "name": "BAZIL KITCHEN",
+      "address": "46 RACE COURSE ROAD 218559",
+      "postal_code": "218559",
+      "coordinates": {
+        "lat": 1.3081,
+        "lng": 103.8509
+      },
+      "scheme": {
+        "id": 100,
+        "name": "Eating Establishment"
+      },
+      "sub_scheme": {
+        "id": 106,
+        "name": "Restaurant"
+      },
+      "type": {
+        "id": 0,
+        "name": "Default"
+      },
+      "logo_url": null
+    },
+    {
       "id": "93f09dfc-e567-44f5-9e63-02559263f0e3",
       "certificate_number": "EERT26110000075",
       "name": "Minang House",
@@ -82917,6 +82920,30 @@
       "coordinates": {
         "lat": 1.3257,
         "lng": 103.6783
+      },
+      "scheme": {
+        "id": 100,
+        "name": "Eating Establishment"
+      },
+      "sub_scheme": {
+        "id": 106,
+        "name": "Restaurant"
+      },
+      "type": {
+        "id": 0,
+        "name": "Default"
+      },
+      "logo_url": null
+    },
+    {
+      "id": "80abd96b-41e4-4ae5-ab6a-da8f2431e4ec",
+      "certificate_number": "EERT26110000114",
+      "name": "JING",
+      "address": "11 TANJONG KATONG ROAD 02-19/20 KINEX 437157",
+      "postal_code": "437157",
+      "coordinates": {
+        "lat": 1.3146,
+        "lng": 103.8947
       },
       "scheme": {
         "id": 100,
@@ -83258,6 +83285,30 @@
         "name": "Virtual Brand"
       },
       "logo_url": null
+    },
+    {
+      "id": "4d57bbd4-9bf2-4ab8-9791-05213305f92b",
+      "certificate_number": "EERT26120000068",
+      "name": "THE COFFEE BEAN & TEA LEAF",
+      "address": "38 IRRAWADDY ROAD #01-14 329563",
+      "postal_code": "329563",
+      "coordinates": {
+        "lat": 1.3221,
+        "lng": 103.8443
+      },
+      "scheme": {
+        "id": 100,
+        "name": "Eating Establishment"
+      },
+      "sub_scheme": {
+        "id": 106,
+        "name": "Restaurant"
+      },
+      "type": {
+        "id": 0,
+        "name": "Default"
+      },
+      "logo_url": "https://halal.muis.gov.sg/api/halal/icon/66f2cb1e-722d-4f55-96e8-8afe7874907c"
     },
     {
       "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
@@ -99739,6 +99790,30 @@
       "logo_url": null
     },
     {
+      "id": "0a15cd91-18e7-4d93-908f-4355228ea2eb",
+      "certificate_number": "EESC20220000674",
+      "name": "Cafe Fusion @ DHL Air Express Centre",
+      "address": "1 TAI SENG DRIVE #06 DHL AIR EXPRESS CENTRE 535215",
+      "postal_code": "535215",
+      "coordinates": {
+        "lat": 1.3374,
+        "lng": 103.8924
+      },
+      "scheme": {
+        "id": 100,
+        "name": "Eating Establishment"
+      },
+      "sub_scheme": {
+        "id": 109,
+        "name": "Staff Canteen"
+      },
+      "type": {
+        "id": 0,
+        "name": "Default"
+      },
+      "logo_url": null
+    },
+    {
       "id": "e0460a88-52c7-4d33-a361-490a0af248c8",
       "certificate_number": "EESC20220000697",
       "name": "MAKAN POINT @ FOUR POINTS BY SHERATON SINGAPORE, RIVERVIEW",
@@ -105379,6 +105454,30 @@
       "logo_url": null
     },
     {
+      "id": "a50355ad-d693-4f58-b2b6-905f11bb99dd",
+      "certificate_number": "FPCA26110000074",
+      "name": "BAZIL KITCHEN",
+      "address": "46 RACE COURSE ROAD 218559",
+      "postal_code": "218559",
+      "coordinates": {
+        "lat": 1.3081,
+        "lng": 103.8509
+      },
+      "scheme": {
+        "id": 200,
+        "name": "Food Preparation Area"
+      },
+      "sub_scheme": {
+        "id": 202,
+        "name": "Catering Company"
+      },
+      "type": {
+        "id": 0,
+        "name": "Default"
+      },
+      "logo_url": null
+    },
+    {
       "id": "6ab69ba2-dd8b-4799-9f99-fa5d36ea7c34",
       "certificate_number": "FPCA26110000092",
       "name": "L&H CATERING",
@@ -105593,30 +105692,6 @@
         "name": "Default"
       },
       "logo_url": null
-    },
-    {
-      "id": "a1a69f2c-1926-475b-afa9-73efa6b685e1",
-      "certificate_number": "FPCK20220000494",
-      "name": "Halal Section @ NTUC FAIRPRICE",
-      "address": "192 LORONG 4 TOA PAYOH #01-672 310192",
-      "postal_code": "310192",
-      "coordinates": {
-        "lat": 1.3317,
-        "lng": 103.8505
-      },
-      "scheme": {
-        "id": 200,
-        "name": "Food Preparation Area"
-      },
-      "sub_scheme": {
-        "id": 201,
-        "name": "Central Kitchen"
-      },
-      "type": {
-        "id": 0,
-        "name": "Default"
-      },
-      "logo_url": "https://halal.muis.gov.sg/api/halal/icon/34e7312f-2823-43c7-8fad-b1a5ef73565b"
     },
     {
       "id": "a1a69f2c-1926-475b-afa9-73efa6b685e1",
@@ -107376,30 +107451,6 @@
       "coordinates": {
         "lat": 1.3867,
         "lng": 103.909
-      },
-      "scheme": {
-        "id": 200,
-        "name": "Food Preparation Area"
-      },
-      "sub_scheme": {
-        "id": 201,
-        "name": "Central Kitchen"
-      },
-      "type": {
-        "id": 0,
-        "name": "Default"
-      },
-      "logo_url": "https://halal.muis.gov.sg/api/halal/icon/34e7312f-2823-43c7-8fad-b1a5ef73565b"
-    },
-    {
-      "id": "a1a69f2c-1926-475b-afa9-73efa6b685e1",
-      "certificate_number": "FPCK20240001060",
-      "name": "Halal Section @ NTUC FAIRPRICE",
-      "address": "21 CHOA CHU KANG NORTH 6 #B1-01-07 YEWTEE POINT 689578",
-      "postal_code": "689578",
-      "coordinates": {
-        "lat": 1.3971,
-        "lng": 103.7466
       },
       "scheme": {
         "id": 200,
